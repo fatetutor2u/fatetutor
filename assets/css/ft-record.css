@@ -1,0 +1,30 @@
+.rc-form{max-width:760px}
+.rc-check{display:flex;gap:8px;align-items:center;margin:-4px 0 10px;font-size:14px;color:var(--text-soft)}
+.rc-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;margin:12px 0 28px}
+.rc-card{border:1px solid rgba(212,175,55,.25);border-radius:14px;padding:14px 16px;background:rgba(255,255,255,.02);display:flex;flex-direction:column;gap:6px}
+.rc-card h3{margin:0 0 2px;font-size:17px}
+.rc-fact{margin:0;font-size:14px}
+.rc-open{margin-top:auto;font-size:13px;color:var(--jade)}
+.rc-theme{margin:16px 0 22px}
+.rc-theme-head{display:flex;flex-wrap:wrap;gap:10px;align-items:baseline}
+.rc-theme-head h3{margin:0}
+.rc-count{font-family:var(--font-data);font-size:13px;color:var(--gold)}
+.rc-diffs{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px;margin:12px 0 28px}
+.rc-diff{border:1px solid rgba(212,175,55,.22);border-radius:14px;padding:12px 16px}
+.rc-diff.differ{border-color:rgba(224,122,110,.5)}
+.rc-diff-head{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.rc-diff-head h3{margin:0;font-size:16px}
+.rc-badge{font-size:12px;font-weight:600;color:var(--jade)}.rc-diff.differ .rc-badge{color:#e07a6e}
+.rc-sides{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:8px 0}
+.rc-side{display:flex;flex-direction:column;gap:2px}
+.rc-timeline{overflow-x:auto;margin:10px 0 24px}.rc-timeline svg{min-width:760px;width:100%;height:auto;display:block}
+.rc-grid{stroke:rgba(203,213,225,.12)}
+.rc-year{font-size:11px;fill:var(--text-dim);text-anchor:middle;font-family:var(--font-data)}
+.rc-rowname{font-size:12px;fill:var(--text-soft);dominant-baseline:central}
+.rc-span{stroke:rgba(10,14,30,.8);stroke-width:1}
+.rc-span.bazi{fill:rgba(212,175,55,.55)}.rc-span.bazi.alt{fill:rgba(212,175,55,.35)}
+.rc-span.ziwei{fill:rgba(159,140,230,.55)}.rc-span.ziwei.alt{fill:rgba(159,140,230,.35)}
+.rc-span.jyotish{fill:rgba(87,199,182,.55)}.rc-span.jyotish.alt{fill:rgba(87,199,182,.35)}
+.rc-spanlabel{font-size:11px;fill:#0b1020;text-anchor:middle;dominant-baseline:central;font-weight:600;pointer-events:none}
+.rc-today{stroke:var(--gold);stroke-width:2}
+@media(max-width:700px){.rc-sides{grid-template-columns:1fr}}
