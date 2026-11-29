@@ -76,5 +76,13 @@
     module.exports = FTEngine;
   } else {
     root.FTEngine = FTEngine;
+    // The top menu scrolls sideways when it is wider than the screen: bring this page's own link into view.
+    if (typeof document !== "undefined") {
+      const showHere = () => {
+        const nav = document.querySelector(".topnav"), here = nav && nav.querySelector("a.here");
+        if (nav && here && nav.scrollWidth > nav.clientWidth) nav.scrollLeft = Math.max(0, here.offsetLeft - nav.offsetLeft - nav.clientWidth / 3);
+      };
+      if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", showHere); else showHere();
+    }
   }
 })(typeof self !== "undefined" ? self : this);
