@@ -631,6 +631,51 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fatetutor.com/western/"/>
   </url>
   <url>
+    <loc>https://www.fatetutor.com/jyotish/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fatetutor.com/jyotish/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.fatetutor.com/zh-hans/jyotish/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.fatetutor.com/zh-hant/jyotish/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.fatetutor.com/id/jyotish/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.fatetutor.com/ms/jyotish/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fatetutor.com/jyotish/"/>
+  </url>
+  <url>
+    <loc>https://www.fatetutor.com/zh-hans/jyotish/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fatetutor.com/jyotish/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.fatetutor.com/zh-hans/jyotish/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.fatetutor.com/zh-hant/jyotish/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.fatetutor.com/id/jyotish/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.fatetutor.com/ms/jyotish/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fatetutor.com/jyotish/"/>
+  </url>
+  <url>
+    <loc>https://www.fatetutor.com/zh-hant/jyotish/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fatetutor.com/jyotish/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.fatetutor.com/zh-hans/jyotish/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.fatetutor.com/zh-hant/jyotish/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.fatetutor.com/id/jyotish/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.fatetutor.com/ms/jyotish/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fatetutor.com/jyotish/"/>
+  </url>
+  <url>
+    <loc>https://www.fatetutor.com/id/jyotish/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fatetutor.com/jyotish/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.fatetutor.com/zh-hans/jyotish/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.fatetutor.com/zh-hant/jyotish/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.fatetutor.com/id/jyotish/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.fatetutor.com/ms/jyotish/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fatetutor.com/jyotish/"/>
+  </url>
+  <url>
+    <loc>https://www.fatetutor.com/ms/jyotish/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fatetutor.com/jyotish/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.fatetutor.com/zh-hans/jyotish/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.fatetutor.com/zh-hant/jyotish/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.fatetutor.com/id/jyotish/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.fatetutor.com/ms/jyotish/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fatetutor.com/jyotish/"/>
+  </url>
+  <url>
     <loc>https://www.fatetutor.com/almanac/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.fatetutor.com/almanac/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.fatetutor.com/zh-hans/almanac/"/>
