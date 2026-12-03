@@ -22,7 +22,9 @@
   const wsign = (i) => t("pg.western.sign." + WSIGNS[i]);
   const jsign = (i) => t("pg.jyotish.sign." + JSIGNS[i]);
   const tradName = (k) => t("trad." + k + ".name");
-  const list = (items) => items.join(t("pg.record.and", ", "));
+  // "a, b and c"; Chinese joins every item with 、.
+  const list = (items) => language.startsWith("zh") || items.length < 3 ? items.join(t("pg.record.and", ", "))
+    : items.slice(0, -1).join(", ") + t("pg.record.and", ", ") + items[items.length - 1];
   const pageOf = { bazi: "bazi/", zodiac: "zodiac/", numerology: "numerology/", weton: "weton/", ziwei: "ziwei/", qizheng: "qizheng/", western: "western/", jyotish: "jyotish/" };
   const href = (p) => "../" + p;
 

@@ -75,6 +75,22 @@
     center.append(el("small", "", t("pg.ziwei.center.basis." + m.time_basis, "", { t: m.local_used })));
   }
 
+  // The book's character words for the major stars in the life palace, each with its source.
+  function drawReading(c) {
+    const box = $("zw-reading"); box.textContent = "";
+    c.statements.forEach((s) => {
+      const a = el("article", "statement");
+      const tags = el("div", "tags");
+      tags.append(el("span", "tag tradition", t("label.tradition")), el("span", "tag theme", t("theme." + s.theme)), el("span", "tag review", t("label.review")));
+      const src = el("p", "source", t("label.source") + ": " + t("source.kind." + s.source.kind) + " · " + s.source.work + " · " + s.source.passage + " ");
+      src.append(el("q", "", s.source.quote));
+      a.append(el("p", "text", t("rule." + s.rule)), tags, src);
+      box.append(a);
+    });
+    c.life_silent.forEach((x) => box.append(el("p", "soft", t("pg.ziwei.reading.silent", "", { star: t("pg.ziwei.star." + x.star), s: x.strength }))));
+    if (!box.childNodes.length) box.append(el("p", "soft", t("pg.ziwei.reading.empty")));
+  }
+
   function drawSteps(c) {
     const out = $("zw-steps"); out.textContent = "";
     const add = (text) => out.append(el("li", "", text));
@@ -108,7 +124,7 @@
     try { c = engine.call(req); } catch (e) { error.textContent = t("pg.ziwei.error.input"); error.hidden = false; console.error(e); return; }
     $("result").hidden = false;
     $("result-title").textContent = c.year_zh + " · " + c.palaces[c.life_branch].stem_zh + c.palaces[c.life_branch].branch_zh + " 命 · " + c.bureau.nayin_zh;
-    drawBoard(c); drawCenter(c); drawSteps(c);
+    drawBoard(c); drawCenter(c); drawSteps(c); drawReading(c);
     if (event) $("result").scrollIntoView({ behavior: "smooth", block: "start" });
   }
 
