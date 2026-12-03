@@ -105,6 +105,21 @@
     });
   }
 
+  // The Brihat Jataka statement for the Moon's star-group, with its label, review mark and source.
+  function drawReading(c) {
+    const box = $("jy-reading"); box.textContent = "";
+    (c.statements || []).forEach((s) => {
+      const a = el("article", "statement");
+      a.append(el("p", "text", t("rule." + s.rule)));
+      const tags = el("div", "tags");
+      tags.append(el("span", "tag tradition", t("label.tradition")), el("span", "tag theme", t("theme." + s.theme)), el("span", "tag review", t("label.review")));
+      const src = el("p", "source", t("label.source") + ": " + t("source.kind." + s.source.kind) + " · " + s.source.work + " · " + s.source.passage + " ");
+      src.append(el("q", "", s.source.quote));
+      a.append(tags, src);
+      box.append(a);
+    });
+  }
+
   function drawDasa(c) {
     const box = $("jy-dasa"); box.textContent = "";
     const today = new Date().toISOString().slice(0, 10);
@@ -169,7 +184,7 @@
     const lg = c.lagna ? c.lagna.sign : -1, lg9 = c.lagna ? c.lagna.navamsa : -1;
     drawChart($("jy-d1"), c, (b) => b.sign, lg, "D1");
     drawChart($("jy-d9"), c, (b) => b.navamsa, lg9, "D9");
-    drawTable(c); drawMoon(c); drawDasa(c); drawSteps(c);
+    drawTable(c); drawMoon(c); drawReading(c); drawDasa(c); drawSteps(c);
     if (event) $("result").scrollIntoView({ behavior: "smooth", block: "start" });
   }
 
