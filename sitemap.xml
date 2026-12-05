@@ -766,6 +766,51 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fatetutor.com/record/"/>
   </url>
   <url>
+    <loc>https://www.fatetutor.com/life-dna/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fatetutor.com/life-dna/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.fatetutor.com/zh-hans/life-dna/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.fatetutor.com/zh-hant/life-dna/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.fatetutor.com/id/life-dna/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.fatetutor.com/ms/life-dna/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fatetutor.com/life-dna/"/>
+  </url>
+  <url>
+    <loc>https://www.fatetutor.com/zh-hans/life-dna/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fatetutor.com/life-dna/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.fatetutor.com/zh-hans/life-dna/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.fatetutor.com/zh-hant/life-dna/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.fatetutor.com/id/life-dna/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.fatetutor.com/ms/life-dna/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fatetutor.com/life-dna/"/>
+  </url>
+  <url>
+    <loc>https://www.fatetutor.com/zh-hant/life-dna/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fatetutor.com/life-dna/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.fatetutor.com/zh-hans/life-dna/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.fatetutor.com/zh-hant/life-dna/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.fatetutor.com/id/life-dna/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.fatetutor.com/ms/life-dna/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fatetutor.com/life-dna/"/>
+  </url>
+  <url>
+    <loc>https://www.fatetutor.com/id/life-dna/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fatetutor.com/life-dna/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.fatetutor.com/zh-hans/life-dna/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.fatetutor.com/zh-hant/life-dna/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.fatetutor.com/id/life-dna/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.fatetutor.com/ms/life-dna/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fatetutor.com/life-dna/"/>
+  </url>
+  <url>
+    <loc>https://www.fatetutor.com/ms/life-dna/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fatetutor.com/life-dna/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.fatetutor.com/zh-hans/life-dna/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.fatetutor.com/zh-hant/life-dna/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.fatetutor.com/id/life-dna/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.fatetutor.com/ms/life-dna/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fatetutor.com/life-dna/"/>
+  </url>
+  <url>
     <loc>https://www.fatetutor.com/parallel-life/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.fatetutor.com/parallel-life/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.fatetutor.com/zh-hans/parallel-life/"/>

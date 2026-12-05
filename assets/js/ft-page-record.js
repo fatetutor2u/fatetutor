@@ -241,6 +241,13 @@
       $("rc-time").disabled = $("rc-notime").checked;
       $("rc-download").addEventListener("click", download);
       $("rc-clear").addEventListener("click", forget);
+      // Carry the birth used here into Life DNA (this browser tab only, the same shape other pages read).
+      $("rc-to-lifedna").addEventListener("click", () => {
+        if (!last) return;
+        const i = last.input, b = { date: i.date, time: i.time || "", notime: !i.time, zone: i.tz, sex: i.sex || "", name: $("rc-name").value.trim(),
+          place: i.lat === null || i.lat === undefined ? null : { lat: i.lat, lon: i.lon, tz: i.tz } };
+        try { sessionStorage.setItem("ft.birth", JSON.stringify(b)); } catch (e) { /* private mode */ }
+      });
       $("lang").addEventListener("change", (event) => { const next = event.target.value; location.href = next === "en" ? "/record/" : "/" + next + "/record/"; });
       if ($("rc-date").value && ($("rc-time").value || $("rc-notime").checked)) build();
     } catch (error) {
