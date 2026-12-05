@@ -131,6 +131,32 @@
     });
   }
 
+  // Ptolemy III.18: the sentences, then how the planet that rules the mind was found.
+  function drawReading(c) {
+    const box = $("we-reading"); box.textContent = "";
+    (c.statements || []).forEach((s) => {
+      const a = el("article", "statement");
+      a.append(el("p", "text", t("rule." + s.rule)));
+      const tags = el("div", "tags");
+      tags.append(el("span", "tag tradition", t("label.tradition")), el("span", "tag theme", t("theme." + s.theme)), el("span", "tag review", t("label.review")));
+      const src = el("p", "source", t("label.source") + ": " + t("source.kind." + s.source.kind) + " · " + s.source.work + " · " + s.source.passage + " ");
+      src.append(el("q", "", s.source.quote));
+      a.append(tags, src);
+      box.append(a);
+    });
+    const how = $("we-mind"); how.textContent = "";
+    const m = c.mind || {};
+    // "a, b and c" (Chinese: 「a、b与c」).
+    const names = (list) => { const n = list.map(bodyName), comma = language.startsWith("zh") ? "、" : ", ";
+      return n.length < 2 ? n.join("") : n.slice(0, -1).join(comma) + t("pg.western.mind.and") + n[n.length - 1]; };
+    if (m.reason === "needs_place") { how.append(el("p", "soft small", t("pg.western.mind.needs_place"))); return; }
+    how.append(el("p", "soft small", t("pg.western.mind.claims", "", { claims: m.claims.map((x) => bodyName(x.planet) + " " + x.total).join(language.startsWith("zh") ? "、" : ", ") })));
+    if (m.reason === "tie") { how.append(el("p", "soft small", t("pg.western.mind.tie", "", { planets: names(m.tied) }))); return; }
+    const g = m.glory, yn = (b) => t("pg.western.mind." + (b ? "yes" : "no"));
+    how.append(el("p", "soft small", t("pg.western.mind.ruler", "", { ruler: names(m.ruler), planet: bodyName(g.planet), own: yn(g.own_place || g.oriental),
+      house: yn(g.angle_or_succedent), state: bodyName(g.planet) + (language.startsWith("zh") ? "" : " ") + t("pg.western.mind." + (g.in_glory ? "glory" : "inglory")) })));
+  }
+
   function drawSteps(c) {
     const out = $("we-steps"); out.textContent = "";
     const add = (text) => out.append(el("li", "", text));
@@ -163,7 +189,7 @@
     $("result-title").textContent = c.houses
       ? t("pg.western.title.result", "", { sun: s("sun"), moon: s("moon"), asc: signName(Math.floor(c.houses.asc / 30) % 12) })
       : t("pg.western.title.noplace", "", { sun: s("sun"), moon: s("moon") });
-    drawWheel(c); drawTables(c); drawAspects(c); drawSteps(c);
+    drawWheel(c); drawTables(c); drawAspects(c); drawReading(c); drawSteps(c);
     if (event) $("result").scrollIntoView({ behavior: "smooth", block: "start" });
   }
 
