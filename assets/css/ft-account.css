@@ -1,0 +1,6 @@
+/* Fate Tutor account and privacy pages (stage 7b) */
+.account-page .ac-wrap { max-width: 760px; display: grid; gap: 1.2rem; }
+.account-page .cast-panel h2 { margin-top: 0; }
+.account-page .ac-danger { border-color: rgba(214, 120, 120, .45); }
+.account-page .ac-draft { color: var(--gold, #d9b45a); }
+.account-page .legal h2 { margin: 1.4rem 0 .4rem; font-size: 1.15rem; }

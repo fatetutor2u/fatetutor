@@ -146,7 +146,9 @@
   }
 
   function restore(saved) {
-    if (!saved || saved.kind !== "fate-tutor-life-dna" || !saved.birth) return false;
+    if (!saved || saved.kind !== "fate-tutor-life-dna") return false;
+    // Brought back from an account without birth details: fill the answers and ticks, and wait for the birth.
+    if (!saved.birth) { fillFacts(saved.facts || {}); marks = Object.assign({}, saved.marks || {}); return false; }
     const b = saved.birth;
     fillBirth({ date: b.date, time: b.time || "", notime: !b.time, zone: b.tz, sex: b.sex || "", lat: b.lat, lon: b.lon });
     fillFacts(saved.facts || {});

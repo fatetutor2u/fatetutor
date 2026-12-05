@@ -855,4 +855,49 @@
     <xhtml:link rel="alternate" hreflang="ms" href="https://www.fatetutor.com/ms/parallel-life/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fatetutor.com/parallel-life/"/>
   </url>
+  <url>
+    <loc>https://www.fatetutor.com/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fatetutor.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.fatetutor.com/zh-hans/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.fatetutor.com/zh-hant/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.fatetutor.com/id/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.fatetutor.com/ms/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fatetutor.com/privacy/"/>
+  </url>
+  <url>
+    <loc>https://www.fatetutor.com/zh-hans/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fatetutor.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.fatetutor.com/zh-hans/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.fatetutor.com/zh-hant/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.fatetutor.com/id/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.fatetutor.com/ms/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fatetutor.com/privacy/"/>
+  </url>
+  <url>
+    <loc>https://www.fatetutor.com/zh-hant/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fatetutor.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.fatetutor.com/zh-hans/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.fatetutor.com/zh-hant/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.fatetutor.com/id/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.fatetutor.com/ms/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fatetutor.com/privacy/"/>
+  </url>
+  <url>
+    <loc>https://www.fatetutor.com/id/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fatetutor.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.fatetutor.com/zh-hans/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.fatetutor.com/zh-hant/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.fatetutor.com/id/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.fatetutor.com/ms/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fatetutor.com/privacy/"/>
+  </url>
+  <url>
+    <loc>https://www.fatetutor.com/ms/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fatetutor.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.fatetutor.com/zh-hans/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.fatetutor.com/zh-hant/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.fatetutor.com/id/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.fatetutor.com/ms/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fatetutor.com/privacy/"/>
+  </url>
 </urlset>
