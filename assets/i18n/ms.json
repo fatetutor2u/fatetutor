@@ -2465,5 +2465,19 @@
   "pg.privacy.s11.p": "Untuk sebarang soalan tentang data anda, atau untuk meminta kami membetulkan atau memadamnya, hantar e-mel ke fatetutor2u@gmail.com.",
   "pg.account.google_or": "Atau log masuk dengan Google:",
   "pg.account.err.google": "Log masuk dengan Google tidak dapat disemak. Cuba lagi, atau guna kod e-mel.",
-  "footer.privacy": "Dasar privasi"
+  "footer.privacy": "Dasar privasi",
+  "pg.ziwei.form.set": "Kaedah",
+  "pg.ziwei.set.book": "Kitab klasik (紫微斗數全書)",
+  "pg.ziwei.set.modern": "Kaedah aplikasi moden",
+  "pg.ziwei.set.note.modern": "Kaedah moden: beginilah banyak aplikasi carta masa kini menyusun carta, bukan daripada kitab klasik. Halaman ini mengikut iztro 2.6.5, pustaka carta terbuka (lesen MIT), dan pemeriksa kami membandingkan 3,000 carta dengannya sebelum setiap keluaran. Kaedah ini menambah 火星 dan 鈴星, membezakan 天魁 daripada 天鉞, menunjukkan kecerahan setiap bintang, mengira bulan lompat sebagai bulan itu sehingga hari ke-15 dan sebagai bulan berikutnya mulai hari ke-16, dan memulakan tempoh sepuluh tahun di 命. Empat belas bintang utama berada di tempat yang sama seperti dalam kitab klasik.",
+  "pg.ziwei.set.label.modern": "Kaedah moden",
+  "pg.ziwei.bright.legend": "Kaedah moden sahaja: tanda kecil selepas nama bintang ialah kecerahannya, daripada 廟 dan 旺 (paling kuat) melalui 得, 利 dan 平 hingga 不 dan 陷 (paling lemah), mengikut jadual iztro.",
+  "pg.ziwei.star.tiankui": "天魁",
+  "pg.ziwei.star.tianyue": "天鉞",
+  "pg.ziwei.star.huoxing": "火星",
+  "pg.ziwei.star.lingxing": "鈴星",
+  "pg.ziwei.star.dikong": "地空",
+  "pg.ziwei.step.leap.modern": "Lahir dalam bulan lompat: kaedah moden mengira hari 1–15 sebagai bulan itu dan mulai hari ke-16 sebagai bulan berikutnya, jadi bulan {m} digunakan.",
+  "pg.ziwei.step.daxian.modern": "{kind}: dalam kaedah moden tempoh sepuluh tahun (大限) bermula di 命 sendiri ({br}) lalu bergerak {dir}, sepuluh tahun setiap istana. Tempoh pertama meliputi umur {a}–{b}; umur dikira cara Cina, 1 semasa lahir.",
+  "pg.ziwei.reading.modern": "Kata-kata perwatakan daripada kitab itu milik susunan klasik. Pilih \"Kitab klasik\" di atas untuk melihatnya; kaedah moden tidak menambah sebarang makna."
 }

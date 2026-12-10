@@ -2465,5 +2465,19 @@
   "pg.privacy.s11.p": "如对你的资料有任何疑问，或要求我们更正或删除，请发邮件至 fatetutor2u@gmail.com。",
   "pg.account.google_or": "或用 Google 登录：",
   "pg.account.err.google": "无法确认 Google 登录，请再试一次，或改用邮箱登录码。",
-  "footer.privacy": "隐私政策"
+  "footer.privacy": "隐私政策",
+  "pg.ziwei.form.set": "排盘方法",
+  "pg.ziwei.set.book": "古籍（紫微斗数全书）",
+  "pg.ziwei.set.modern": "现代排盘软件的方法",
+  "pg.ziwei.set.note.modern": "现代方法：这是当今许多排盘软件的排法，并非出自古籍。本页依开源排盘库 iztro 2.6.5（MIT 许可），每次发布前由核对程序与其逐一比对 3,000 张命盘。它加排火星、铃星，分出天魁与天钺，标出各星亮度；闰月十五日以前算本月，十六日起算下月；大限从命宫起。十四主星的位置与古籍相同。",
+  "pg.ziwei.set.label.modern": "现代方法",
+  "pg.ziwei.bright.legend": "仅现代方法：星名后的小字是亮度，由庙、旺（最强）经得、利、平到不、陷（最弱），依 iztro 的表。",
+  "pg.ziwei.star.tiankui": "天魁",
+  "pg.ziwei.star.tianyue": "天钺",
+  "pg.ziwei.star.huoxing": "火星",
+  "pg.ziwei.star.lingxing": "铃星",
+  "pg.ziwei.star.dikong": "地空",
+  "pg.ziwei.step.leap.modern": "生于闰月：现代方法以初一至十五算本月，十六日起算下月，故用{m}月。",
+  "pg.ziwei.step.daxian.modern": "{kind}：现代方法的大限从命宫（{br}）本身起，{dir}，每宫十年。第一限为{a}–{b}岁（虚岁，出生即一岁）。",
+  "pg.ziwei.reading.modern": "书中的性格字句属于古籍排法。请在上方选择“古籍”查看；现代方法不另加任何含义。"
 }

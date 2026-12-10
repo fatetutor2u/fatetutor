@@ -2465,5 +2465,19 @@
   "pg.privacy.s11.p": "For any question about your data, or to ask us to correct or delete it, email fatetutor2u@gmail.com.",
   "pg.account.google_or": "Or sign in with Google:",
   "pg.account.err.google": "Google sign-in could not be checked. Please try again, or use an email code.",
-  "footer.privacy": "Privacy policy"
+  "footer.privacy": "Privacy policy",
+  "pg.ziwei.form.set": "Method",
+  "pg.ziwei.set.book": "Classical book (紫微斗數全書)",
+  "pg.ziwei.set.modern": "Modern app method",
+  "pg.ziwei.set.note.modern": "Modern method: this is how many of today's chart apps set out the chart, not a classical book. It follows iztro 2.6.5, an open chart library (MIT licence), and our checker compares 3,000 charts with it before every release. It adds 火星 and 鈴星, tells 天魁 from 天鉞, shows each star's brightness, counts a leap month as that month up to day 15 and as the next month from day 16, and starts the ten-year periods at 命. The fourteen major stars stand where the classical book puts them.",
+  "pg.ziwei.set.label.modern": "Modern method",
+  "pg.ziwei.bright.legend": "Modern method only: the small mark after a star is its brightness, from 廟 and 旺 (strongest) through 得, 利 and 平 to 不 and 陷 (weakest), as iztro's table gives it.",
+  "pg.ziwei.star.tiankui": "天魁",
+  "pg.ziwei.star.tianyue": "天鉞",
+  "pg.ziwei.star.huoxing": "火星",
+  "pg.ziwei.star.lingxing": "鈴星",
+  "pg.ziwei.star.dikong": "地空",
+  "pg.ziwei.step.leap.modern": "Born in a leap month: the modern method counts days 1–15 as that month and days 16 on as the next month, so month {m} is used.",
+  "pg.ziwei.step.daxian.modern": "{kind}: in the modern method the ten-year periods (大限) start at 命 itself ({br}) and go {dir}, ten years a palace. The first covers ages {a}–{b}; ages are counted the Chinese way, 1 at birth.",
+  "pg.ziwei.reading.modern": "The book's character words belong to the classical set. Choose \"Classical book\" above to see them; the modern method adds no meanings."
 }

@@ -16,6 +16,10 @@ Data and reference works
 - Position of the Moon and other formulas: Jean Meeus, "Astronomical Algorithms".
 - Classical Chinese texts are in the public domain and were read from Chinese
   Wikisource (https://zh.wikisource.org).
+- Zi Wei Dou Shu, modern method: the 四化 and brightness tables and the placement
+  rules follow iztro 2.6.5 (https://github.com/SylarLong/iztro), rewritten in Rust.
+  iztro is MIT licensed, "Copyright (c) 2023 All Contributors"; the MIT licence
+  text is the same as the one printed for the libraries below.
 - Fonts (Playfair Display, Plus Jakarta Sans, Space Grotesk) are loaded from
   Google Fonts under the SIL Open Font License; they are not part of this site's files.
 

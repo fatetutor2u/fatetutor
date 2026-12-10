@@ -2465,5 +2465,19 @@
   "pg.privacy.s11.p": "Untuk pertanyaan apa pun tentang data Anda, atau untuk meminta kami memperbaiki atau menghapusnya, kirim email ke fatetutor2u@gmail.com.",
   "pg.account.google_or": "Atau masuk dengan Google:",
   "pg.account.err.google": "Masuk dengan Google tidak dapat diperiksa. Coba lagi, atau pakai kode email.",
-  "footer.privacy": "Kebijakan privasi"
+  "footer.privacy": "Kebijakan privasi",
+  "pg.ziwei.form.set": "Metode",
+  "pg.ziwei.set.book": "Kitab klasik (紫微斗數全書)",
+  "pg.ziwei.set.modern": "Metode aplikasi modern",
+  "pg.ziwei.set.note.modern": "Metode modern: beginilah banyak aplikasi bagan masa kini menyusun bagan, bukan dari kitab klasik. Halaman ini mengikuti iztro 2.6.5, pustaka bagan terbuka (lisensi MIT), dan pemeriksa kami membandingkan 3.000 bagan dengannya sebelum setiap rilis. Metode ini menambahkan 火星 dan 鈴星, membedakan 天魁 dari 天鉞, menunjukkan terang tiap bintang, menghitung bulan kabisat sebagai bulan itu sampai tanggal 15 dan sebagai bulan berikutnya mulai tanggal 16, dan memulai periode sepuluh tahun di 命. Keempat belas bintang utama berada di tempat yang sama seperti dalam kitab klasik.",
+  "pg.ziwei.set.label.modern": "Metode modern",
+  "pg.ziwei.bright.legend": "Hanya metode modern: tanda kecil sesudah nama bintang adalah terangnya, dari 廟 dan 旺 (terkuat) lewat 得, 利 dan 平 sampai 不 dan 陷 (terlemah), menurut tabel iztro.",
+  "pg.ziwei.star.tiankui": "天魁",
+  "pg.ziwei.star.tianyue": "天鉞",
+  "pg.ziwei.star.huoxing": "火星",
+  "pg.ziwei.star.lingxing": "鈴星",
+  "pg.ziwei.star.dikong": "地空",
+  "pg.ziwei.step.leap.modern": "Lahir di bulan kabisat: metode modern menghitung tanggal 1–15 sebagai bulan itu dan mulai tanggal 16 sebagai bulan berikutnya, jadi dipakai bulan {m}.",
+  "pg.ziwei.step.daxian.modern": "{kind}: dalam metode modern periode sepuluh tahun (大限) dimulai di 命 sendiri ({br}) lalu bergerak {dir}, sepuluh tahun per istana. Periode pertama mencakup usia {a}–{b}; usia dihitung cara Tionghoa, 1 saat lahir.",
+  "pg.ziwei.reading.modern": "Kata-kata watak dari kitab itu milik susunan klasik. Pilih \"Kitab klasik\" di atas untuk melihatnya; metode modern tidak menambahkan makna apa pun."
 }

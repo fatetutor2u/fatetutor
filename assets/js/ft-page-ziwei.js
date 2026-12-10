@@ -52,6 +52,7 @@
       const stars = el("div", "zw-stars");
       p.stars.slice().sort((a, b) => (b.major - a.major)).forEach((s) => {
         const node = el(s.major ? "b" : "span", "", t("pg.ziwei.star." + s.key, s.name_zh));
+        if (s.bright_zh) node.append(el("small", "zw-bright", s.bright_zh));
         if (s.hua) node.append(el("sup", s.hua === "ji" ? "ji" : "", t("pg.ziwei.hua." + s.hua)));
         stars.append(node);
       });
@@ -78,6 +79,7 @@
   // The book's character words for the major stars in the life palace, each with its source.
   function drawReading(c) {
     const box = $("zw-reading"); box.textContent = "";
+    if (c.set === "modern") { box.append(el("p", "soft", t("pg.ziwei.reading.modern"))); return; }
     c.statements.forEach((s) => {
       const a = el("article", "statement");
       const tags = el("div", "tags");
@@ -96,7 +98,8 @@
     const add = (text) => out.append(el("li", "", text));
     const m = c.moment;
     if (m.late_zi_hour) add(t("pg.ziwei.step.late"));
-    if (m.lunar.is_leap) add(t("pg.ziwei.step.leap", "", { m: c.month }));
+    const modern = c.set === "modern";
+    if (m.lunar.is_leap) add(t(modern ? "pg.ziwei.step.leap.modern" : "pg.ziwei.step.leap", "", { m: c.month }));
     const mp = BRANCHES[(2 + c.month - 1) % 12];
     add(t("pg.ziwei.step.month", "", { m: c.month, mp }));
     add(t("pg.ziwei.step.life", "", { mp, h: c.hour_zh, life: BRANCHES[c.life_branch], body: BRANCHES[c.body_branch] }));
@@ -105,7 +108,7 @@
     add(t("pg.ziwei.step.ziwei", "", { d: c.day, n: c.bureau.number, zw: BRANCHES[c.ziwei_branch], tf: BRANCHES[c.tianfu_branch] }));
     if (c.daxian) {
       const first = c.daxian[0], yang = "甲丙戊庚壬".includes(c.year_zh[0]);
-      add(t("pg.ziwei.step.daxian", "", { kind: t("pg.ziwei.kind." + (yang ? "yang_" : "yin_") + c.sex), pname: t("pg.ziwei.palace." + c.palaces[first.branch].name),
+      add(t(modern ? "pg.ziwei.step.daxian.modern" : "pg.ziwei.step.daxian", "", { kind: t("pg.ziwei.kind." + (yang ? "yang_" : "yin_") + c.sex), pname: t("pg.ziwei.palace." + c.palaces[first.branch].name),
         br: first.branch_zh, dir: t("pg.ziwei.dir." + (c.daxian_forward ? "forward" : "backward")), a: first.from_age, b: first.to_age }));
     } else add(t("pg.ziwei.step.daxian.none"));
   }
@@ -119,11 +122,14 @@
     if (!date || !time || !tz || year < 1901 || year > 2099 || (lon !== null && !(lon >= -180 && lon <= 180))) { error.textContent = t("pg.ziwei.error.input"); error.hidden = false; return; }
     const req = { cmd: "ziwei", date, time, tz };
     if ($("zw-sex").value) req.sex = $("zw-sex").value;
+    req.set = $("zw-set").value === "modern" ? "modern" : "book";
     if (lon !== null) req.lon = lon; else req.time_basis = "clock";
     let c;
     try { c = engine.call(req); } catch (e) { error.textContent = t("pg.ziwei.error.input"); error.hidden = false; console.error(e); return; }
     $("result").hidden = false;
-    $("result-title").textContent = c.year_zh + " · " + c.palaces[c.life_branch].stem_zh + c.palaces[c.life_branch].branch_zh + " 命 · " + c.bureau.nayin_zh;
+    $("result-title").textContent = c.year_zh + " · " + c.palaces[c.life_branch].stem_zh + c.palaces[c.life_branch].branch_zh + " 命 · " + c.bureau.nayin_zh
+      + (c.set === "modern" ? " · " + t("pg.ziwei.set.label.modern") : "");
+    $("zw-bright-legend").hidden = c.set !== "modern";
     drawBoard(c); drawCenter(c); drawSteps(c); drawReading(c);
     if (event) $("result").scrollIntoView({ behavior: "smooth", block: "start" });
   }
@@ -136,6 +142,10 @@
       fillForm();
       $("zw-form").addEventListener("submit", cast);
       $("zw-sex").addEventListener("change", () => { if ($("zw-date").value && $("zw-time").value) cast(); });
+      $("zw-set").addEventListener("change", () => {
+        $("zw-set-note").hidden = $("zw-set").value !== "modern";
+        if ($("zw-date").value && $("zw-time").value) cast();
+      });
       $("lang").addEventListener("change", (event) => { const next = event.target.value; location.href = next === "en" ? "/ziwei/" : "/" + next + "/ziwei/"; });
       if ($("zw-date").value && $("zw-time").value) cast();
     } catch (error) {
