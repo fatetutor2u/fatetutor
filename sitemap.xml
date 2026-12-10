@@ -406,6 +406,51 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fatetutor.com/ziwei/"/>
   </url>
   <url>
+    <loc>https://www.fatetutor.com/ziwei-secondary/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fatetutor.com/ziwei-secondary/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.fatetutor.com/zh-hans/ziwei-secondary/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.fatetutor.com/zh-hant/ziwei-secondary/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.fatetutor.com/id/ziwei-secondary/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.fatetutor.com/ms/ziwei-secondary/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fatetutor.com/ziwei-secondary/"/>
+  </url>
+  <url>
+    <loc>https://www.fatetutor.com/zh-hans/ziwei-secondary/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fatetutor.com/ziwei-secondary/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.fatetutor.com/zh-hans/ziwei-secondary/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.fatetutor.com/zh-hant/ziwei-secondary/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.fatetutor.com/id/ziwei-secondary/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.fatetutor.com/ms/ziwei-secondary/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fatetutor.com/ziwei-secondary/"/>
+  </url>
+  <url>
+    <loc>https://www.fatetutor.com/zh-hant/ziwei-secondary/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fatetutor.com/ziwei-secondary/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.fatetutor.com/zh-hans/ziwei-secondary/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.fatetutor.com/zh-hant/ziwei-secondary/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.fatetutor.com/id/ziwei-secondary/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.fatetutor.com/ms/ziwei-secondary/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fatetutor.com/ziwei-secondary/"/>
+  </url>
+  <url>
+    <loc>https://www.fatetutor.com/id/ziwei-secondary/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fatetutor.com/ziwei-secondary/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.fatetutor.com/zh-hans/ziwei-secondary/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.fatetutor.com/zh-hant/ziwei-secondary/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.fatetutor.com/id/ziwei-secondary/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.fatetutor.com/ms/ziwei-secondary/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fatetutor.com/ziwei-secondary/"/>
+  </url>
+  <url>
+    <loc>https://www.fatetutor.com/ms/ziwei-secondary/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fatetutor.com/ziwei-secondary/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.fatetutor.com/zh-hans/ziwei-secondary/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.fatetutor.com/zh-hant/ziwei-secondary/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.fatetutor.com/id/ziwei-secondary/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.fatetutor.com/ms/ziwei-secondary/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fatetutor.com/ziwei-secondary/"/>
+  </url>
+  <url>
     <loc>https://www.fatetutor.com/liuren/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.fatetutor.com/liuren/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.fatetutor.com/zh-hans/liuren/"/>

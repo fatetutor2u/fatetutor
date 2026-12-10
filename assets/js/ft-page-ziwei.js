@@ -79,7 +79,7 @@
   // The book's character words for the major stars in the life palace, each with its source.
   function drawReading(c) {
     const box = $("zw-reading"); box.textContent = "";
-    if (c.set === "modern") { box.append(el("p", "soft", t("pg.ziwei.reading.modern"))); return; }
+    if (c.set === "modern") return; // the secondary page shows no book readings
     c.statements.forEach((s) => {
       const a = el("article", "statement");
       const tags = el("div", "tags");
@@ -122,14 +122,13 @@
     if (!date || !time || !tz || year < 1901 || year > 2099 || (lon !== null && !(lon >= -180 && lon <= 180))) { error.textContent = t("pg.ziwei.error.input"); error.hidden = false; return; }
     const req = { cmd: "ziwei", date, time, tz };
     if ($("zw-sex").value) req.sex = $("zw-sex").value;
-    req.set = $("zw-set").value === "modern" ? "modern" : "book";
+    req.set = document.body.dataset.zwSet === "modern" ? "modern" : "book";
     if (lon !== null) req.lon = lon; else req.time_basis = "clock";
     let c;
     try { c = engine.call(req); } catch (e) { error.textContent = t("pg.ziwei.error.input"); error.hidden = false; console.error(e); return; }
     $("result").hidden = false;
     $("result-title").textContent = c.year_zh + " · " + c.palaces[c.life_branch].stem_zh + c.palaces[c.life_branch].branch_zh + " 命 · " + c.bureau.nayin_zh
       + (c.set === "modern" ? " · " + t("pg.ziwei.set.label.modern") : "");
-    $("zw-bright-legend").hidden = c.set !== "modern";
     drawBoard(c); drawCenter(c); drawSteps(c); drawReading(c);
     if (event) $("result").scrollIntoView({ behavior: "smooth", block: "start" });
   }
@@ -142,11 +141,7 @@
       fillForm();
       $("zw-form").addEventListener("submit", cast);
       $("zw-sex").addEventListener("change", () => { if ($("zw-date").value && $("zw-time").value) cast(); });
-      $("zw-set").addEventListener("change", () => {
-        $("zw-set-note").hidden = $("zw-set").value !== "modern";
-        if ($("zw-date").value && $("zw-time").value) cast();
-      });
-      $("lang").addEventListener("change", (event) => { const next = event.target.value; location.href = next === "en" ? "/ziwei/" : "/" + next + "/ziwei/"; });
+      $("lang").addEventListener("change", (event) => { const next = event.target.value; const path = document.body.dataset.zwPath || "ziwei/"; location.href = next === "en" ? "/" + path : "/" + next + "/" + path; });
       if ($("zw-date").value && $("zw-time").value) cast();
     } catch (error) {
       $("zw-error").textContent = t("pg.ziwei.error.load", "The calculator could not load. Refresh and try again."); $("zw-error").hidden = false; console.error(error);
