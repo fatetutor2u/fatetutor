@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-hidden="true"><g transform="rotate(180 200 200)">
+<g fill="none" stroke="#1b1c1b" stroke-width="0.8">
+<circle cx="200" cy="200" r="196"/>
+<circle cx="200" cy="200" r="188"/>
+<circle cx="200" cy="200" r="160"/>
+<circle cx="200" cy="200" r="150"/>
+<circle cx="200" cy="200" r="118"/>
+<circle cx="200" cy="200" r="108"/>
+<circle cx="200" cy="200" r="74"/>
+<circle cx="200" cy="200" r="66"/>
+<circle cx="200" cy="200" r="30"/>
+</g><g stroke="#1b1c1b" stroke-width="0.6">
+<line x1="200.00" y1="12.00" x2="200.00" y2="4.00"/>
+<line x1="216.39" y1="12.72" x2="216.56" y2="10.72"/>
+<line x1="232.65" y1="14.86" x2="232.99" y2="12.89"/>
+<line x1="248.66" y1="18.41" x2="250.73" y2="10.68"/>
+<line x1="264.30" y1="23.34" x2="264.98" y2="21.46"/>
+<line x1="279.45" y1="29.61" x2="280.30" y2="27.80"/>
+<line x1="294.00" y1="37.19" x2="298.00" y2="30.26"/>
+<line x1="307.83" y1="46.00" x2="308.98" y2="44.36"/>
+<line x1="320.84" y1="55.98" x2="322.13" y2="54.45"/>
+<line x1="332.94" y1="67.06" x2="338.59" y2="61.41"/>
+<line x1="344.02" y1="79.16" x2="345.55" y2="77.87"/>
+<line x1="354.00" y1="92.17" x2="355.64" y2="91.02"/>
+<line x1="362.81" y1="106.00" x2="369.74" y2="102.00"/>
+<line x1="370.39" y1="120.55" x2="372.20" y2="119.70"/>
+<line x1="376.66" y1="135.70" x2="378.54" y2="135.02"/>
+<line x1="381.59" y1="151.34" x2="389.32" y2="149.27"/>
+<line x1="385.14" y1="167.35" x2="387.11" y2="167.01"/>
+<line x1="387.28" y1="183.61" x2="389.28" y2="183.44"/>
+<line x1="388.00" y1="200.00" x2="396.00" y2="200.00"/>
+<line x1="387.28" y1="216.39" x2="389.28" y2="216.56"/>
+<line x1="385.14" y1="232.65" x2="387.11" y2="232.99"/>
+<line x1="381.59" y1="248.66" x2="389.32" y2="250.73"/>
+<line x1="376.66" y1="264.30" x2="378.54" y2="264.98"/>
+<line x1="370.39" y1="279.45" x2="372.20" y2="280.30"/>
+<line x1="362.81" y1="294.00" x2="369.74" y2="298.00"/>
+<line x1="354.00" y1="307.83" x2="355.64" y2="308.98"/>
+<line x1="344.02" y1="320.84" x2="345.55" y2="322.13"/>
+<line x1="332.94" y1="332.94" x2="338.59" y2="338.59"/>
+<line x1="320.84" y1="344.02" x2="322.13" y2="345.55"/>
+<line x1="307.83" y1="354.00" x2="308.98" y2="355.64"/>
+<line x1="294.00" y1="362.81" x2="298.00" y2="369.74"/>
+<line x1="279.45" y1="370.39" x2="280.30" y2="372.20"/>
+<line x1="264.30" y1="376.66" x2="264.98" y2="378.54"/>
+<line x1="248.66" y1="381.59" x2="250.73" y2="389.32"/>
+<line x1="232.65" y1="385.14" x2="232.99" y2="387.11"/>
+<line x1="216.39" y1="387.28" x2="216.56" y2="389.28"/>
+<line x1="200.00" y1="388.00" x2="200.00" y2="396.00"/>
+<line x1="183.61" y1="387.28" x2="183.44" y2="389.28"/>
+<line x1="167.35" y1="385.14" x2="167.01" y2="387.11"/>
+<line x1="151.34" y1="381.59" x2="149.27" y2="389.32"/>
+<line x1="135.70" y1="376.66" x2="135.02" y2="378.54"/>
+<line x1="120.55" y1="370.39" x2="119.70" y2="372.20"/>
+<line x1="106.00" y1="362.81" x2="102.00" y2="369.74"/>
+<line x1="92.17" y1="354.00" x2="91.02" y2="355.64"/>
+<line x1="79.16" y1="344.02" x2="77.87" y2="345.55"/>
+<line x1="67.06" y1="332.94" x2="61.41" y2="338.59"/>
+<line x1="55.98" y1="320.84" x2="54.45" y2="322.13"/>
+<line x1="46.00" y1="307.83" x2="44.36" y2="308.98"/>
+<line x1="37.19" y1="294.00" x2="30.26" y2="298.00"/>
+<line x1="29.61" y1="279.45" x2="27.80" y2="280.30"/>
+<line x1="23.34" y1="264.30" x2="21.46" y2="264.98"/>
+<line x1="18.41" y1="248.66" x2="10.68" y2="250.73"/>
+<line x1="14.86" y1="232.65" x2="12.89" y2="232.99"/>
+<line x1="12.72" y1="216.39" x2="10.72" y2="216.56"/>
+<line x1="12.00" y1="200.00" x2="4.00" y2="200.00"/>
+<line x1="12.72" y1="183.61" x2="10.72" y2="183.44"/>
+<line x1="14.86" y1="167.35" x2="12.89" y2="167.01"/>
+<line x1="18.41" y1="151.34" x2="10.68" y2="149.27"/>
+<line x1="23.34" y1="135.70" x2="21.46" y2="135.02"/>
+<line x1="29.61" y1="120.55" x2="27.80" y2="119.70"/>
+<line x1="37.19" y1="106.00" x2="30.26" y2="102.00"/>
+<line x1="46.00" y1="92.17" x2="44.36" y2="91.02"/>
+<line x1="55.98" y1="79.16" x2="54.45" y2="77.87"/>
+<line x1="67.06" y1="67.06" x2="61.41" y2="61.41"/>
+<line x1="79.16" y1="55.98" x2="77.87" y2="54.45"/>
+<line x1="92.17" y1="46.00" x2="91.02" y2="44.36"/>
+<line x1="106.00" y1="37.19" x2="102.00" y2="30.26"/>
+<line x1="120.55" y1="29.61" x2="119.70" y2="27.80"/>
+<line x1="135.70" y1="23.34" x2="135.02" y2="21.46"/>
+<line x1="151.34" y1="18.41" x2="149.27" y2="10.68"/>
+<line x1="167.35" y1="14.86" x2="167.01" y2="12.89"/>
+<line x1="183.61" y1="12.72" x2="183.44" y2="10.72"/>
+<line x1="219.58" y1="51.28" x2="224.54" y2="13.61"/>
+<line x1="257.40" y1="61.42" x2="271.94" y2="26.31"/>
+<line x1="291.31" y1="81.00" x2="314.45" y2="50.85"/>
+<line x1="319.00" y1="108.69" x2="349.15" y2="85.55"/>
+<line x1="338.58" y1="142.60" x2="373.69" y2="128.06"/>
+<line x1="348.72" y1="180.42" x2="386.39" y2="175.46"/>
+<line x1="348.72" y1="219.58" x2="386.39" y2="224.54"/>
+<line x1="338.58" y1="257.40" x2="373.69" y2="271.94"/>
+<line x1="319.00" y1="291.31" x2="349.15" y2="314.45"/>
+<line x1="291.31" y1="319.00" x2="314.45" y2="349.15"/>
+<line x1="257.40" y1="338.58" x2="271.94" y2="373.69"/>
+<line x1="219.58" y1="348.72" x2="224.54" y2="386.39"/>
+<line x1="180.42" y1="348.72" x2="175.46" y2="386.39"/>
+<line x1="142.60" y1="338.58" x2="128.06" y2="373.69"/>
+<line x1="108.69" y1="319.00" x2="85.55" y2="349.15"/>
+<line x1="81.00" y1="291.31" x2="50.85" y2="314.45"/>
+<line x1="61.42" y1="257.40" x2="26.31" y2="271.94"/>
+<line x1="51.28" y1="219.58" x2="13.61" y2="224.54"/>
+<line x1="51.28" y1="180.42" x2="13.61" y2="175.46"/>
+<line x1="61.42" y1="142.60" x2="26.31" y2="128.06"/>
+<line x1="81.00" y1="108.69" x2="50.85" y2="85.55"/>
+<line x1="108.69" y1="81.00" x2="85.55" y2="50.85"/>
+<line x1="142.60" y1="61.42" x2="128.06" y2="26.31"/>
+<line x1="180.42" y1="51.28" x2="175.46" y2="13.61"/>
+<line x1="228.32" y1="131.63" x2="257.40" y2="61.42"/>
+<line x1="268.37" y1="171.68" x2="338.58" y2="142.60"/>
+<line x1="268.37" y1="228.32" x2="338.58" y2="257.40"/>
+<line x1="228.32" y1="268.37" x2="257.40" y2="338.58"/>
+<line x1="171.68" y1="268.37" x2="142.60" y2="338.58"/>
+<line x1="131.63" y1="228.32" x2="61.42" y2="257.40"/>
+<line x1="131.63" y1="171.68" x2="61.42" y2="142.60"/>
+<line x1="171.68" y1="131.63" x2="142.60" y2="61.42"/>
+</g>
+<g font-family="Noto Serif SC, SimSun, Songti SC, serif" font-size="17" fill="#1b1c1b" text-anchor="middle" dominant-baseline="central">
+<text x="200.0" y="31.0" fill="#950b08" transform="rotate(0 200.0 31.0)">子</text>
+<text x="243.7" y="36.8" fill="#1b1c1b" transform="rotate(15 243.7 36.8)">癸</text>
+<text x="284.5" y="53.6" fill="#1b1c1b" transform="rotate(30 284.5 53.6)">丑</text>
+<text x="319.5" y="80.5" fill="#1b1c1b" transform="rotate(45 319.5 80.5)">艮</text>
+<text x="346.4" y="115.5" fill="#1b1c1b" transform="rotate(60 346.4 115.5)">寅</text>
+<text x="363.2" y="156.3" fill="#1b1c1b" transform="rotate(75 363.2 156.3)">甲</text>
+<text x="369.0" y="200.0" fill="#950b08" transform="rotate(90 369.0 200.0)">卯</text>
+<text x="363.2" y="243.7" fill="#1b1c1b" transform="rotate(105 363.2 243.7)">乙</text>
+<text x="346.4" y="284.5" fill="#1b1c1b" transform="rotate(120 346.4 284.5)">辰</text>
+<text x="319.5" y="319.5" fill="#1b1c1b" transform="rotate(135 319.5 319.5)">巽</text>
+<text x="284.5" y="346.4" fill="#1b1c1b" transform="rotate(150 284.5 346.4)">巳</text>
+<text x="243.7" y="363.2" fill="#1b1c1b" transform="rotate(165 243.7 363.2)">丙</text>
+<text x="200.0" y="369.0" fill="#950b08" transform="rotate(180 200.0 369.0)">午</text>
+<text x="156.3" y="363.2" fill="#1b1c1b" transform="rotate(195 156.3 363.2)">丁</text>
+<text x="115.5" y="346.4" fill="#1b1c1b" transform="rotate(210 115.5 346.4)">未</text>
+<text x="80.5" y="319.5" fill="#1b1c1b" transform="rotate(225 80.5 319.5)">坤</text>
+<text x="53.6" y="284.5" fill="#1b1c1b" transform="rotate(240 53.6 284.5)">申</text>
+<text x="36.8" y="243.7" fill="#1b1c1b" transform="rotate(255 36.8 243.7)">庚</text>
+<text x="31.0" y="200.0" fill="#950b08" transform="rotate(270 31.0 200.0)">酉</text>
+<text x="36.8" y="156.3" fill="#1b1c1b" transform="rotate(285 36.8 156.3)">辛</text>
+<text x="53.6" y="115.5" fill="#1b1c1b" transform="rotate(300 53.6 115.5)">戌</text>
+<text x="80.5" y="80.5" fill="#1b1c1b" transform="rotate(315 80.5 80.5)">乾</text>
+<text x="115.5" y="53.6" fill="#1b1c1b" transform="rotate(330 115.5 53.6)">亥</text>
+<text x="156.3" y="36.8" fill="#1b1c1b" transform="rotate(345 156.3 36.8)">壬</text>
+</g>
+<g fill="#1b1c1b">
+<g transform="translate(200.0 66.0) rotate(0)">
+<rect x="-13" y="-8.6" width="11" height="3.2"/><rect x="2" y="-8.6" width="11" height="3.2"/>
+<rect x="-13" y="-1.6" width="26" height="3.2"/>
+<rect x="-13" y="5.4" width="11" height="3.2"/><rect x="2" y="5.4" width="11" height="3.2"/>
+</g>
+<text x="200.0" y="109.0" font-family="Noto Serif SC, SimSun, serif" font-size="15" text-anchor="middle" dominant-baseline="central" transform="rotate(0 200.0 109.0)">坎</text>
+<g transform="translate(294.8 105.2) rotate(45)">
+<rect x="-13" y="-8.6" width="26" height="3.2"/>
+<rect x="-13" y="-1.6" width="11" height="3.2"/><rect x="2" y="-1.6" width="11" height="3.2"/>
+<rect x="-13" y="5.4" width="11" height="3.2"/><rect x="2" y="5.4" width="11" height="3.2"/>
+</g>
+<text x="264.3" y="135.7" font-family="Noto Serif SC, SimSun, serif" font-size="15" text-anchor="middle" dominant-baseline="central" transform="rotate(45 264.3 135.7)">艮</text>
+<g transform="translate(334.0 200.0) rotate(90)">
+<rect x="-13" y="-8.6" width="11" height="3.2"/><rect x="2" y="-8.6" width="11" height="3.2"/>
+<rect x="-13" y="-1.6" width="11" height="3.2"/><rect x="2" y="-1.6" width="11" height="3.2"/>
+<rect x="-13" y="5.4" width="26" height="3.2"/>
+</g>
+<text x="291.0" y="200.0" font-family="Noto Serif SC, SimSun, serif" font-size="15" text-anchor="middle" dominant-baseline="central" transform="rotate(90 291.0 200.0)">震</text>
+<g transform="translate(294.8 294.8) rotate(135)">
+<rect x="-13" y="-8.6" width="26" height="3.2"/>
+<rect x="-13" y="-1.6" width="26" height="3.2"/>
+<rect x="-13" y="5.4" width="11" height="3.2"/><rect x="2" y="5.4" width="11" height="3.2"/>
+</g>
+<text x="264.3" y="264.3" font-family="Noto Serif SC, SimSun, serif" font-size="15" text-anchor="middle" dominant-baseline="central" transform="rotate(135 264.3 264.3)">巽</text>
+<g transform="translate(200.0 334.0) rotate(180)">
+<rect x="-13" y="-8.6" width="26" height="3.2"/>
+<rect x="-13" y="-1.6" width="11" height="3.2"/><rect x="2" y="-1.6" width="11" height="3.2"/>
+<rect x="-13" y="5.4" width="26" height="3.2"/>
+</g>
+<text x="200.0" y="291.0" font-family="Noto Serif SC, SimSun, serif" font-size="15" text-anchor="middle" dominant-baseline="central" transform="rotate(180 200.0 291.0)">離</text>
+<g transform="translate(105.2 294.8) rotate(225)">
+<rect x="-13" y="-8.6" width="11" height="3.2"/><rect x="2" y="-8.6" width="11" height="3.2"/>
+<rect x="-13" y="-1.6" width="11" height="3.2"/><rect x="2" y="-1.6" width="11" height="3.2"/>
+<rect x="-13" y="5.4" width="11" height="3.2"/><rect x="2" y="5.4" width="11" height="3.2"/>
+</g>
+<text x="135.7" y="264.3" font-family="Noto Serif SC, SimSun, serif" font-size="15" text-anchor="middle" dominant-baseline="central" transform="rotate(225 135.7 264.3)">坤</text>
+<g transform="translate(66.0 200.0) rotate(270)">
+<rect x="-13" y="-8.6" width="11" height="3.2"/><rect x="2" y="-8.6" width="11" height="3.2"/>
+<rect x="-13" y="-1.6" width="26" height="3.2"/>
+<rect x="-13" y="5.4" width="26" height="3.2"/>
+</g>
+<text x="109.0" y="200.0" font-family="Noto Serif SC, SimSun, serif" font-size="15" text-anchor="middle" dominant-baseline="central" transform="rotate(270 109.0 200.0)">兌</text>
+<g transform="translate(105.2 105.2) rotate(315)">
+<rect x="-13" y="-8.6" width="26" height="3.2"/>
+<rect x="-13" y="-1.6" width="26" height="3.2"/>
+<rect x="-13" y="5.4" width="26" height="3.2"/>
+</g>
+<text x="135.7" y="135.7" font-family="Noto Serif SC, SimSun, serif" font-size="15" text-anchor="middle" dominant-baseline="central" transform="rotate(315 135.7 135.7)">乾</text>
+</g>
+
+
+<rect x="183" y="183" width="34" height="34" fill="#950b08"/><text x="200" y="200" transform="rotate(180 200 200)" font-family="Noto Serif SC, SimSun, serif" font-size="20" fill="#fff" text-anchor="middle" dominant-baseline="central">命</text>
+</g></svg>

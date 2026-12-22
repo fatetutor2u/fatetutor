@@ -26,10 +26,10 @@ table.pro-table thead th { font-family: var(--font-data); font-size: .7rem; lett
 table.pro-table thead th.dm { color: var(--gold); }
 table.pro-table th.row { text-align: left; font-family: var(--font-data); font-size: .7rem; color: var(--text-dim); font-weight: 500; white-space: nowrap; width: 84px; }
 table.pro-table td { cursor: pointer; transition: background .15s; }
-table.pro-table td:hover, table.pro-table td.sel { background: rgba(242, 202, 80, .09); }
-table.pro-table .extra { background: rgba(68, 226, 205, .045); }
-table.pro-table .c-flow_year.extra { background: rgba(147, 215, 255, .05); }
-table.pro-table .c-flow_month.extra { background: rgba(192, 132, 252, .05); }
+table.pro-table td:hover, table.pro-table td.sel { background: rgba(27, 28, 27, .09); }
+table.pro-table .extra { background: rgba(155, 122, 43, .045); }
+table.pro-table .c-flow_year.extra { background: rgba(42, 111, 158, .05); }
+table.pro-table .c-flow_month.extra { background: rgba(107, 70, 168, .05); }
 table.pro-table .big { font-family: var(--font-han); font-size: 2rem; line-height: 1.1; display: block; }
 table.pro-table .god { font-size: .74rem; color: var(--text-soft); white-space: pre-line; line-height: 1.25; display: block; }
 table.pro-table .god.dm { color: var(--gold); font-weight: 700; }
@@ -38,10 +38,10 @@ table.pro-table .god.dm { color: var(--gold); font-weight: 700; }
 .hid b { font-family: var(--font-han); font-size: .98rem; }
 .hid i { font-style: normal; color: var(--text-dim); font-size: .66rem; }
 .stars { display: grid; gap: 3px; justify-items: center; }
-.starchip { font-size: .7rem; color: var(--gold); border: 1px solid rgba(212, 175, 55, .4); border-radius: 999px; padding: 1px 7px; white-space: nowrap; }
+.starchip { font-size: .7rem; color: var(--gold); border: 1px solid rgba(149, 11, 8, .4); border-radius: 999px; padding: 1px 7px; white-space: nowrap; }
 .toggles { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
 .tog { font-size: .76rem; display: inline-flex; gap: 5px; align-items: center; color: var(--text-soft); border: 1px solid var(--line-soft); border-radius: 999px; padding: 3px 9px; cursor: pointer; }
-.tog i { width: 12px; height: 3px; display: inline-block; border-radius: 2px; }
+.tog i { width: 12px; height: 3px; display: inline-block; border-radius:0; }
 .wheel-svg, .star-svg { width: 100%; height: auto; display: block; max-width: 640px; margin: 0 auto; }
 .wheel-svg text, .star-svg text { font-family: var(--font-body); fill: var(--text); }
 .wheel-svg .w-zhi, .wheel-svg .w-gan { font-family: var(--font-han); font-size: 22px; }
@@ -69,8 +69,8 @@ table.pro-table .god.dm { color: var(--gold); font-weight: 700; }
 .lp small, .yp small, .mp small { color: var(--text-dim); font-size: .64rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .lp.on { border-color: var(--jade); box-shadow: 0 0 0 1px var(--jade) inset; }
 .yp.on { border-color: var(--cyan); box-shadow: 0 0 0 1px var(--cyan) inset; }
-.mp.on { border-color: #c084fc; box-shadow: 0 0 0 1px #c084fc inset; }
-.lp.now { background: rgba(212, 175, 55, .08); }
+.mp.on { border-color: #6b46a8; box-shadow: 0 0 0 1px #6b46a8 inset; }
+.lp.now { background: rgba(27, 28, 27, .08); }
 @media (max-width: 960px) {
   .pro-layout { grid-template-columns: 1fr; }
   .pro-explain { position: static; max-height: none; }

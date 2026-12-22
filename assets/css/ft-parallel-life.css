@@ -24,7 +24,7 @@
 .pl-lens a { color: var(--gold); }
 .pl-mapcard { position: sticky; top: 76px; }
 .pl-map-svg { width: 100%; height: auto; display: block; }
-.pl-map-svg .pl-link { stroke: rgba(212, 175, 55, .28); stroke-width: 1.2; }
+.pl-map-svg .pl-link { stroke: rgba(27, 28, 27, .28); stroke-width: 1.2; }
 .pl-map-svg .pl-node { cursor: pointer; outline: none; }
 .pl-map-svg .pl-node:hover circle, .pl-map-svg .pl-node:focus circle { stroke-width: 3; }
 .pl-map-svg text { font-family: var(--font-body); fill: var(--text); }
@@ -50,7 +50,7 @@
 .pl-chart-svg { width: 100%; height: auto; display: block; }
 .pl-chart-svg text { font-family: var(--font-data); }
 .pl-chart-svg .pl-axis { font-size: 11px; fill: var(--text-dim); }
-.pl-chart-svg .pl-grid { stroke: rgba(255, 255, 255, .06); }
+.pl-chart-svg .pl-grid { stroke: rgba(27, 28, 27, .06); }
 .pl-chart-svg .pl-zero { stroke: var(--error); stroke-dasharray: 5 4; stroke-width: 1.2; }
 .pl-chart-svg .pl-lensline { stroke: var(--jade); stroke-dasharray: 2 4; }
 .pl-chart-svg .pl-lenstext { font-size: 12px; fill: var(--jade); font-family: var(--font-han); }

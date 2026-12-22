@@ -16,7 +16,7 @@
   const FIXED = ["water", "earth", "wood", "wood", "earth", "fire", "fire", "earth", "metal", "metal", "earth", "water"];
   const STEM_ELEMENT = ["wood", "wood", "fire", "fire", "earth", "earth", "metal", "metal", "water", "water"];
   const ELEMENTS = ["wood", "fire", "earth", "metal", "water"];
-  const COLOR = { wood: "#5fd4a0", fire: "#ff8a6b", earth: "#e9c349", metal: "#cbd5e1", water: "#7bd0ff" };
+  const COLOR = { wood: "#2f7d4f", fire: "#b8321e", earth: "#9b7a2b", metal: "#5d6670", water: "#1f5f8b" };
 
   const items = ANIMALS.map((id, i) => ({ id: id, i: i }));
   const glyph = (api, i) => (api.lang === "zh-hant" ? GLYPH_T : GLYPH_S)[i];

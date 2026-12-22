@@ -15,7 +15,7 @@
   const BRANCH = "子丑寅卯辰巳午未申酉戌亥";
   const ELEMENTS = ["wood", "fire", "earth", "metal", "water"];
   const EL_HAN = "木火土金水";
-  const COLOR = { wood: "#5fd4a0", fire: "#ff8a6b", earth: "#e9c349", metal: "#cbd5e1", water: "#7bd0ff" };
+  const COLOR = { wood: "#2f7d4f", fire: "#b8321e", earth: "#9b7a2b", metal: "#5d6670", water: "#1f5f8b" };
   const GODS = ["bi_jian", "jie_cai", "shi_shen", "shang_guan", "pian_cai", "zheng_cai", "qi_sha", "zheng_guan", "pian_yin", "zheng_yin"];
   // Opening line of each stem's verse in 滴天髓 · 天干論 (same text as rust/ft-reading/src/rules.rs).
   const VERSE = [

@@ -19,8 +19,8 @@
   const PAGE = "parallel-life/";
   const SVG = "http://www.w3.org/2000/svg";
   const SAVE_KEY = "ft.parallel.world";
-  const LABEL_COLOR = { user_fact: "#f2ca50", evidence: "#93d7ff", assumption: "#c084fc", tradition: "#44e2cd", simulated: "#ff8a6b" };
-  const BRANCH_COLOR = ["#f2ca50", "#44e2cd", "#93d7ff", "#ff8a6b", "#c084fc", "#5fd4a0", "#f472b6", "#e9c349", "#7bd0ff", "#cbd5e1", "#fca5a5", "#a3e635"];
+  const LABEL_COLOR = { user_fact: "#950b08", evidence: "#2a6f9e", assumption: "#6b46a8", tradition: "#127a6c", simulated: "#b8321e" };
+  const BRANCH_COLOR = ["#950b08", "#127a6c", "#2a6f9e", "#b8321e", "#6b46a8", "#2f7d4f", "#a8326e", "#9b7a2b", "#1f5f8b", "#5d6670", "#b4534e", "#4d7c0f"];
   const ROLE_KINDS = ["employer", "customer_group", "business_partner", "household_member", "industry", "local_market", "policy_maker"];
   const ITEM_KINDS = ["news", "policy", "report", "indicator", "fiction"];
   const SHOCK_KINDS = ["income_pause", "unexpected_cost", "opportunity"];

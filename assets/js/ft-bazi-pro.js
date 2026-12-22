@@ -13,9 +13,9 @@
   const GAN = "甲乙丙丁戊己庚辛壬癸";
   const ZHI = "子丑寅卯辰巳午未申酉戌亥";
   const ORDER = ["wood", "fire", "earth", "metal", "water"];
-  const COL = { wood: "#5fd4a0", fire: "#ff8a6b", earth: "#e9c349", metal: "#cbd5e1", water: "#7bd0ff" };
-  const REL_COLOR = { stem_he: "#44e2cd", stem_chong: "#ff8a6b", liu_he: "#44e2cd", liu_chong: "#ff8a6b", san_he: "#93d7ff",
-    ban_he: "#93d7ff", san_hui: "#e9c349", xing: "#c084fc", zi_xing: "#c084fc", liu_hai: "#f472b6", liu_po: "#94a3b8" };
+  const COL = { wood: "#2f7d4f", fire: "#b8321e", earth: "#9b7a2b", metal: "#5d6670", water: "#1f5f8b" };
+  const REL_COLOR = { stem_he: "#127a6c", stem_chong: "#b8321e", liu_he: "#127a6c", liu_chong: "#b8321e", san_he: "#2a6f9e",
+    ban_he: "#2a6f9e", san_hui: "#9b7a2b", xing: "#6b46a8", zi_xing: "#6b46a8", liu_hai: "#a8326e", liu_po: "#5d6670" };
   const REL_KINDS = ["liu_he", "liu_chong", "san_he", "ban_he", "san_hui", "stem_he", "stem_chong", "xing", "zi_xing", "liu_hai", "liu_po"];
   const KEYS = ["year", "month", "day", "hour"];
   const SVG = "http://www.w3.org/2000/svg";
@@ -174,14 +174,14 @@
     const W = 620, cx = 310, cy = 300, R = 220, r2 = 120;
     const s = sv("svg", { viewBox: "0 0 " + W + " 600", class: "wheel-svg", role: "img", "aria-label": t("pg.bazi.pro.tab.wheel") });
     const pos = (i, r) => { const a = (-90 + i * 30) * Math.PI / 180; return [cx + r * Math.cos(a), cy + r * Math.sin(a)]; };
-    s.appendChild(sv("circle", { cx: cx, cy: cy, r: R + 28, fill: "none", stroke: "rgba(212,175,55,.22)" }));
+    s.appendChild(sv("circle", { cx: cx, cy: cy, r: R + 28, fill: "none", stroke: "rgba(27, 28, 27, .22)" }));
     const used = {};
     cols.forEach((c) => { (used[c.p.branch] = used[c.p.branch] || []).push(short(c)); });
     for (let i = 0; i < 12; i++) {
       const [x, y] = pos(i, R), lit = !!used[i];
       const el2 = ["water", "earth", "wood", "wood", "earth", "fire", "fire", "earth", "metal", "metal", "earth", "water"][i];
-      s.appendChild(sv("circle", { cx: x, cy: y, r: 25, fill: lit ? COL[el2] + "33" : "rgba(255,255,255,.03)", stroke: lit ? COL[el2] : "rgba(255,255,255,.14)", "stroke-width": lit ? 2 : 1 }));
-      s.appendChild(sv("text", { x: x, y: y + 8, "text-anchor": "middle", class: "w-zhi", fill: lit ? COL[el2] : "#6b7280", text: ZHI[i] }));
+      s.appendChild(sv("circle", { cx: x, cy: y, r: 25, fill: lit ? COL[el2] + "33" : "rgba(27, 28, 27, .03)", stroke: lit ? COL[el2] : "rgba(27, 28, 27, .14)", "stroke-width": lit ? 2 : 1 }));
+      s.appendChild(sv("text", { x: x, y: y + 8, "text-anchor": "middle", class: "w-zhi", fill: lit ? COL[el2] : "#777777", text: ZHI[i] }));
       if (lit) { const [lx, ly] = pos(i, R + 48); s.appendChild(sv("text", { x: lx, y: ly + 4, "text-anchor": "middle", class: "w-lab", text: used[i].join(" · ") })); }
     }
     const stemPos = (k) => { const a = (-90 + 360 * k / cols.length + 180 / cols.length) * Math.PI / 180; return [cx + r2 * Math.cos(a), cy + r2 * Math.sin(a)]; };
@@ -242,17 +242,17 @@
     });
     const s = sv("svg", { viewBox: "0 0 600 540", class: "star-svg", role: "img", "aria-label": t("pg.bazi.pro.tab.star") });
     s.appendChild(sv("defs", null, [
-      sv("marker", { id: "pro-arr", viewBox: "0 0 10 10", refX: 9, refY: 5, markerWidth: 7, markerHeight: 7, orient: "auto" }, [sv("path", { d: "M0,0 L10,5 L0,10 z", fill: "#5fd4a0" })]),
-      sv("marker", { id: "pro-arr2", viewBox: "0 0 10 10", refX: 9, refY: 5, markerWidth: 7, markerHeight: 7, orient: "auto" }, [sv("path", { d: "M0,0 L10,5 L0,10 z", fill: "#ff8a6b" })]),
+      sv("marker", { id: "pro-arr", viewBox: "0 0 10 10", refX: 9, refY: 5, markerWidth: 7, markerHeight: 7, orient: "auto" }, [sv("path", { d: "M0,0 L10,5 L0,10 z", fill: "#2f7d4f" })]),
+      sv("marker", { id: "pro-arr2", viewBox: "0 0 10 10", refX: 9, refY: 5, markerWidth: 7, markerHeight: 7, orient: "auto" }, [sv("path", { d: "M0,0 L10,5 L0,10 z", fill: "#b8321e" })]),
     ]));
     const cx = 300, cy = 285, R = 178;
     const P = ORDER.map((e, i) => { const a = (-90 + i * 72) * Math.PI / 180; return [cx + R * Math.cos(a), cy + R * Math.sin(a)]; });
     const cut = (a, b2, dd) => { const dx = b2[0] - a[0], dy = b2[1] - a[1], L = Math.hypot(dx, dy); return [a[0] + dx * dd / L, a[1] + dy * dd / L, b2[0] - dx * dd / L, b2[1] - dy * dd / L]; };
     for (let i = 0; i < 5; i++) {
       const [x1, y1, x2, y2] = cut(P[i], P[(i + 1) % 5], 56);
-      s.appendChild(sv("line", { x1: x1, y1: y1, x2: x2, y2: y2, stroke: "#5fd4a0", "stroke-width": 1.8, "marker-end": "url(#pro-arr)", opacity: 0.85 }));
+      s.appendChild(sv("line", { x1: x1, y1: y1, x2: x2, y2: y2, stroke: "#2f7d4f", "stroke-width": 1.8, "marker-end": "url(#pro-arr)", opacity: 0.85 }));
       const [a1, b1, a2, b2] = cut(P[i], P[(i + 2) % 5], 56);
-      s.appendChild(sv("line", { x1: a1, y1: b1, x2: a2, y2: b2, stroke: "#ff8a6b", "stroke-width": 1.4, "stroke-dasharray": "5 4", "marker-end": "url(#pro-arr2)", opacity: 0.75 }));
+      s.appendChild(sv("line", { x1: a1, y1: b1, x2: a2, y2: b2, stroke: "#b8321e", "stroke-width": 1.4, "stroke-dasharray": "5 4", "marker-end": "url(#pro-arr2)", opacity: 0.75 }));
     }
     const max = Math.max.apply(null, ORDER.map((e) => count[e]).concat([1]));
     ORDER.forEach((e, i) => {
