@@ -107,6 +107,9 @@ button, input, select { font: inherit; color: inherit; }
   .topbar .wrap { flex-wrap: wrap; row-gap: 4px; padding-top: 6px; padding-bottom: 6px; }
   .topnav { width: 100%; order: 2; }
   .topnav a { padding: 6px 8px; }
+  /* short menus (home and the first pages): wrap so every link shows on a phone */
+  .topnav:not(:has(a:nth-of-type(6))) { flex-wrap: wrap; overflow: visible; row-gap: 2px; }
+  .topnav:not(:has(a:nth-of-type(6))) .lang { position: static; box-shadow: none; }
 }
 
 /* ---------- buttons ---------- */
