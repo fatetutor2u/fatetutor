@@ -913,7 +913,7 @@
   "pg.pl.rule.tradition": "Jika Anda sudah membuat bacaan BaZi, siklus sepuluh tahunannya ditampilkan di samping tahun-tahun sebagai catatan tradisi yang diberi label. Siklus itu tidak pernah mengubah satu angka pun.",
   "pg.pl.rule.offlimits": "Kehidupan Paralel tidak menyimulasikan kesehatan, akhir hidup atau peristiwa besar, dan tidak memberi putusan soal keuangan, hukum, medis atau pernikahan. Untuk keputusan seperti itu, bicarakan dengan tenaga profesional yang berkualifikasi.",
   "pg.pl.rule.privacy": "Semuanya dihitung di perangkat Anda sendiri. Tidak ada yang dikirim ke Fate Tutor atau siapa pun; menyimpan atau tidak adalah pilihan Anda.",
-  "pg.pl.rule.later": "Segera hadir, dengan akun: dunia tersimpan di berbagai perangkat, bukti publik bertanggal yang bisa Anda lampirkan, dan percakapan terpandu tentang cabang-cabang Anda.",
+  "pg.pl.rule.later": "Segera hadir, dengan akun: dunia tersimpan di berbagai perangkat dan percakapan terpandu tentang cabang-cabang Anda.",
   "pg.pl.label.user_fact": "Dari Anda",
   "pg.pl.label.evidence": "Bukti",
   "pg.pl.label.assumption": "Asumsi Anda",
@@ -2493,5 +2493,15 @@
   "pg.ziwei2.rule.p2": "Halaman ini tidak meramal dan tidak menambahkan makna bintang.",
   "pg.ziwei2.source.title": "iztro, pustaka bagan terbuka",
   "pg.ziwei2.source.p1": "Aturannya mengikuti iztro 2.6.5 (github.com/SylarLong/iztro, lisensi MIT), pustaka terbuka yang dipakai banyak aplikasi bagan, ditulis ulang di mesin Fate Tutor sendiri. Sebelum setiap rilis, pemeriksa kami menyusun 3.000 bagan acak dengan keduanya dan mewajibkan setiap istana, bintang, terang, 四化 dan periode sepuluh tahun sama.",
-  "pg.ziwei2.source.p2": "Ini konvensi modern, bukan teks klasik, karena itu diberi label modern dan diletakkan di halaman sendiri."
+  "pg.ziwei2.source.p2": "Ini konvensi modern, bukan teks klasik, karena itu diberi label modern dan diletakkan di halaman sendiri.",
+  "pg.pl.official.add": "Tambah angka resmi",
+  "pg.pl.official.pick": "Pilih angka resmi",
+  "pg.pl.official.none": "Angka resmi tidak dapat dimuat saat ini. Anda tetap bisa menambah item secara manual.",
+  "pg.pl.official.hint": "Hanya dari statistik resmi. Angka ini adalah bukti; bagaimana angka ini mengubah pendapatan atau biaya Anda tetap merupakan asumsi Anda sendiri.",
+  "pg.pl.official.credit": "Angka resmi: Departemen Statistik Malaysia (DOSM), OpenDOSM, CC BY 4.0.",
+  "pg.pl.official.dosm.inflation": "Malaysia: inflasi harga konsumen, tahun ke tahun",
+  "pg.pl.official.dosm.unemployment": "Malaysia: tingkat pengangguran",
+  "pg.pl.official.dosm.wage": "Malaysia: median upah bulanan, pekerja sektor formal",
+  "pg.pl.official.dosm.hhincome": "Malaysia: median pendapatan rumah tangga per bulan",
+  "pg.pl.official.value.myr_month": "RM {value} per bulan"
 }

@@ -20,8 +20,11 @@ Data and reference works
   rules follow iztro 2.6.5 (https://github.com/SylarLong/iztro), rewritten in Rust.
   iztro is MIT licensed, "Copyright (c) 2023 All Contributors"; the MIT licence
   text is the same as the one printed for the libraries below.
-- Fonts (Playfair Display, Plus Jakarta Sans, Space Grotesk) are loaded from
-  Google Fonts under the SIL Open Font License; they are not part of this site's files.
+- Official figures on the Parallel Life page: Department of Statistics Malaysia
+  (DOSM), OpenDOSM (https://open.dosm.gov.my), Creative Commons Attribution 4.0.
+  Each figure carries its dataset and page; Fate Tutor shows it unchanged.
+- Fonts (Playfair Display, Cormorant Garamond, Proza Libre, Space Grotesk) are loaded
+  from Google Fonts under the SIL Open Font License; they are not part of this site's files.
 
 The Rust standard library is also built in. It is dual-licensed MIT / Apache-2.0,
 copyright The Rust Project Contributors (https://www.rust-lang.org).

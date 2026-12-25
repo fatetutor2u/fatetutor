@@ -913,7 +913,7 @@
   "pg.pl.rule.tradition": "如果您已經看過八字，它的大運會作為標註清楚的傳統說明，顯示在年份旁邊。大運絕不會改動任何一個數字。",
   "pg.pl.rule.offlimits": "平行人生不模擬健康狀況、生命終結或重大變故，也不對財務、法律、醫療或婚姻下任何結論。這些決定請諮詢合格的專業人士。",
   "pg.pl.rule.privacy": "所有計算都在您自己的裝置上進行。不會傳送任何資料給 Fate Tutor 或任何人；要不要儲存由您決定。",
-  "pg.pl.rule.later": "日後開設帳戶後將提供：跨裝置儲存的世界、可附上的註明日期的公開證據，以及圍繞您各個分支的引導式對話。",
+  "pg.pl.rule.later": "日後開設帳戶後將提供：跨裝置儲存的世界，以及圍繞您各個分支的引導式對話。",
   "pg.pl.label.user_fact": "您提供的",
   "pg.pl.label.evidence": "證據",
   "pg.pl.label.assumption": "您的假設",
@@ -2493,5 +2493,15 @@
   "pg.ziwei2.rule.p2": "本頁不作預測，也不附加星曜含義。",
   "pg.ziwei2.source.title": "iztro，開源排盤庫",
   "pg.ziwei2.source.p1": "規則依 iztro 2.6.5（github.com/SylarLong/iztro，MIT 授權），即許多排盤軟體所用的開源庫，並以 Fate Tutor 自己的引擎重寫。每次發布前，核對程式用兩者各排 3,000 張隨機命盤，要求每個宮位、星曜、亮度、四化與大限完全一致。",
-  "pg.ziwei2.source.p2": "這是現代慣例，並非古籍，因此標明為現代方法，單獨成頁。"
+  "pg.ziwei2.source.p2": "這是現代慣例，並非古籍，因此標明為現代方法，單獨成頁。",
+  "pg.pl.official.add": "新增官方數據",
+  "pg.pl.official.pick": "選擇一項官方數據",
+  "pg.pl.official.none": "目前無法載入官方數據。您仍可手動新增一項。",
+  "pg.pl.official.hint": "僅來自官方統計。數據本身是證據；它如何影響您的收入或開支，仍由您自己假設。",
+  "pg.pl.official.credit": "官方數據：馬來西亞統計局（DOSM）OpenDOSM，CC BY 4.0。",
+  "pg.pl.official.dosm.inflation": "馬來西亞：消費者物價通脹（按年）",
+  "pg.pl.official.dosm.unemployment": "馬來西亞：失業率",
+  "pg.pl.official.dosm.wage": "馬來西亞：正規部門僱員月薪中位數",
+  "pg.pl.official.dosm.hhincome": "馬來西亞：家庭月收入中位數",
+  "pg.pl.official.value.myr_month": "每月 RM {value}"
 }

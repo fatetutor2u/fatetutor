@@ -913,7 +913,7 @@
   "pg.pl.rule.tradition": "Jika anda sudah membuat bacaan BaZi, kitaran sepuluh tahunnya dipaparkan di sebelah tahun-tahun sebagai catatan tradisi yang dilabel. Kitaran itu tidak pernah mengubah walau satu angka pun.",
   "pg.pl.rule.offlimits": "Kehidupan Selari tidak mensimulasikan kesihatan, akhir hayat atau peristiwa besar, dan tidak memberikan sebarang ketetapan tentang kewangan, undang-undang, perubatan atau perkahwinan. Untuk keputusan sebegitu, berbincanglah dengan profesional yang bertauliah.",
   "pg.pl.rule.privacy": "Semuanya dikira pada peranti anda sendiri. Tiada apa-apa yang dihantar kepada Fate Tutor atau sesiapa pun; menyimpan atau tidak ialah pilihan anda.",
-  "pg.pl.rule.later": "Akan datang, dengan akaun: dunia yang disimpan merentas peranti, bukti awam bertarikh yang boleh anda lampirkan, dan perbualan berpandu tentang cabang-cabang anda.",
+  "pg.pl.rule.later": "Akan datang, dengan akaun: dunia yang disimpan merentas peranti dan perbualan berpandu tentang cabang-cabang anda.",
   "pg.pl.label.user_fact": "Daripada anda",
   "pg.pl.label.evidence": "Bukti",
   "pg.pl.label.assumption": "Andaian anda",
@@ -2493,5 +2493,15 @@
   "pg.ziwei2.rule.p2": "Halaman ini tidak meramal dan tidak menambah makna bintang.",
   "pg.ziwei2.source.title": "iztro, pustaka carta terbuka",
   "pg.ziwei2.source.p1": "Peraturannya mengikut iztro 2.6.5 (github.com/SylarLong/iztro, lesen MIT), pustaka terbuka yang digunakan banyak aplikasi carta, ditulis semula dalam enjin Fate Tutor sendiri. Sebelum setiap keluaran, pemeriksa kami menyusun 3,000 carta rawak dengan kedua-duanya dan mewajibkan setiap istana, bintang, kecerahan, 四化 dan tempoh sepuluh tahun sama.",
-  "pg.ziwei2.source.p2": "Ini konvensyen moden, bukan teks klasik, sebab itu dilabel moden dan diletakkan di halaman sendiri."
+  "pg.ziwei2.source.p2": "Ini konvensyen moden, bukan teks klasik, sebab itu dilabel moden dan diletakkan di halaman sendiri.",
+  "pg.pl.official.add": "Tambah angka rasmi",
+  "pg.pl.official.pick": "Pilih angka rasmi",
+  "pg.pl.official.none": "Angka rasmi tidak dapat dimuatkan sekarang. Anda masih boleh menambah item secara manual.",
+  "pg.pl.official.hint": "Hanya daripada statistik rasmi. Angka ini ialah bukti; bagaimana ia mengubah pendapatan atau kos anda tetap andaian anda sendiri.",
+  "pg.pl.official.credit": "Angka rasmi: Jabatan Perangkaan Malaysia (DOSM), OpenDOSM, CC BY 4.0.",
+  "pg.pl.official.dosm.inflation": "Malaysia: inflasi harga pengguna, tahun ke tahun",
+  "pg.pl.official.dosm.unemployment": "Malaysia: kadar pengangguran",
+  "pg.pl.official.dosm.wage": "Malaysia: gaji bulanan penengah, pekerja sektor formal",
+  "pg.pl.official.dosm.hhincome": "Malaysia: pendapatan isi rumah bulanan penengah",
+  "pg.pl.official.value.myr_month": "RM {value} sebulan"
 }

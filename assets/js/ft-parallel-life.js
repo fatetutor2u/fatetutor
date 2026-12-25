@@ -54,6 +54,26 @@
     return n;
   }
   const money = (v) => new Intl.NumberFormat(LOCALE[st.lang], { maximumFractionDigits: 0 }).format(v);
+
+  // Official figures (stage 7d): read from Fate Tutor's Evidence engine, through the Gate. The live site
+  // uses api.fatetutor.com; the preview on the owner's computer (port 8521) uses the test engines (8540).
+  // Nothing about the visitor is sent: the request carries no cookie and no data.
+  const API = location.hostname === "www.fatetutor.com" ? "https://api.fatetutor.com"
+    : location.port === "8521" ? location.protocol + "//" + location.hostname + ":8540" : null;
+  let official = null;
+  function loadOfficial() {
+    if (!official) {
+      official = !API ? Promise.resolve([]) : fetch(API + "/evidence", { credentials: "omit" })
+        .then((r) => (r.ok ? r.json() : null)).then((j) => (j && j.ok ? j.data.figures : [])).catch(() => []);
+      official.then((f) => { if (!f.length) official = null; }); // try again next time if nothing came
+    }
+    return official;
+  }
+  function officialText(f) {
+    const n = new Intl.NumberFormat(LOCALE[st.lang], { maximumFractionDigits: 1 }).format(f.value);
+    const v = f.unit === "pct" ? n + "%" : t("pg.pl.official.value." + f.unit, { value: n });
+    return t(f.name_key) + ": " + v + " (" + f.period + ")";
+  }
   const signed = (v) => (v > 0 ? "+" : v < 0 ? "−" : "±") + money(Math.abs(v));
   const short = (s, n) => (s.length > n ? s.slice(0, n - 1) + "…" : s);
   const num = (id, fallback) => { const v = parseFloat($(id).value); return Number.isFinite(v) ? v : fallback; };
@@ -275,7 +295,28 @@
         b.evidence.push({ id: id, kind: "news", summary: "", source: "", observed: today(), expires: "", income_effect_pct: 0, cost_effect_pct: 0 });
         drawBranches();
       });
-      ev.append(addItem);
+      const addOfficial = el("button", { type: "button", class: "ghost", text: t("pg.pl.official.add") });
+      addOfficial.addEventListener("click", async () => {
+        addOfficial.disabled = true;
+        const figs = await loadOfficial();
+        const box = el("div", { class: "pl-official" });
+        if (!figs.length) {
+          box.append(el("p", { class: "soft small", role: "status", text: t("pg.pl.official.none") }));
+        } else {
+          const pick = el("select", { class: "input", "aria-label": t("pg.pl.official.pick") },
+            [el("option", { value: "", text: t("pg.pl.official.pick") })].concat(figs.map((f, i) => el("option", { value: String(i), text: officialText(f) }))));
+          pick.addEventListener("change", () => {
+            const f = figs[Number(pick.value)];
+            if (!f || pick.value === "") return;
+            b.evidence.push({ id: "e" + (b.evidence.length + 1) + "x" + st.nextId++, kind: "indicator", summary: officialText(f), source: f.source,
+              observed: f.observed, expires: f.expires, income_effect_pct: 0, cost_effect_pct: 0 });
+            drawBranches(); schedule();
+          });
+          box.append(pick, el("p", { class: "soft small", text: t("pg.pl.official.hint") }), el("p", { class: "soft small", text: t("pg.pl.official.credit") }));
+        }
+        addOfficial.replaceWith(box);
+      });
+      ev.append(el("div", { class: "pl-actions" }, [addItem, addOfficial]));
       card.append(ev);
 
       // actions

@@ -913,7 +913,7 @@
   "pg.pl.rule.tradition": "If you have done a BaZi reading, its ten-year cycles are shown beside the years as a labelled tradition note. They never change a single figure.",
   "pg.pl.rule.offlimits": "Parallel Life does not simulate health, the end of life or calamities, and it gives no financial, legal, medical or marriage verdicts. For those decisions, speak to a qualified professional.",
   "pg.pl.rule.privacy": "Everything is worked out on your own device. Nothing is sent to Fate Tutor or anyone else; saving is your choice.",
-  "pg.pl.rule.later": "Coming later, with an account: saved worlds across devices, dated public evidence you can attach, and a guided conversation about your branches.",
+  "pg.pl.rule.later": "Coming later, with an account: saved worlds across devices and a guided conversation about your branches.",
   "pg.pl.label.user_fact": "You told us",
   "pg.pl.label.evidence": "Evidence",
   "pg.pl.label.assumption": "Your assumption",
@@ -2493,5 +2493,15 @@
   "pg.ziwei2.rule.p2": "It makes no forecast and adds no star meanings.",
   "pg.ziwei2.source.title": "iztro, an open chart library",
   "pg.ziwei2.source.p1": "The rules follow iztro 2.6.5 (github.com/SylarLong/iztro, MIT licence), the open library many chart apps are built on, rewritten in Fate Tutor's own engine. Before every release our checker sets out 3,000 random charts with both and requires every palace, star, brightness, 四化 and ten-year period to agree.",
-  "pg.ziwei2.source.p2": "This is a modern convention, not a classical text, which is why it is labelled modern and kept on its own page."
+  "pg.ziwei2.source.p2": "This is a modern convention, not a classical text, which is why it is labelled modern and kept on its own page.",
+  "pg.pl.official.add": "Add an official figure",
+  "pg.pl.official.pick": "Choose an official figure",
+  "pg.pl.official.none": "Official figures can't be loaded right now. You can still add an item by hand.",
+  "pg.pl.official.hint": "From official statistics only. The figure is evidence; how it changes your income or costs is still your own assumption.",
+  "pg.pl.official.credit": "Official figures: Department of Statistics Malaysia (DOSM), OpenDOSM, CC BY 4.0.",
+  "pg.pl.official.dosm.inflation": "Malaysia: consumer price inflation, year on year",
+  "pg.pl.official.dosm.unemployment": "Malaysia: unemployment rate",
+  "pg.pl.official.dosm.wage": "Malaysia: median monthly wage, formal sector employees",
+  "pg.pl.official.dosm.hhincome": "Malaysia: median monthly household income",
+  "pg.pl.official.value.myr_month": "RM {value} a month"
 }

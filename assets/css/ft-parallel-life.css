@@ -70,3 +70,5 @@
   .pl-addrole { grid-template-columns: 1fr; }
   .pl-row { grid-template-columns: 1fr 1fr; }
 }
+.pl-official{flex:1 1 100%;display:grid;gap:6px;margin-top:4px}.pl-official select{max-width:100%}
+.pl-sub .pl-actions{flex-wrap:wrap}
