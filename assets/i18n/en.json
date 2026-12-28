@@ -2503,5 +2503,10 @@
   "pg.pl.official.dosm.unemployment": "Malaysia: unemployment rate",
   "pg.pl.official.dosm.wage": "Malaysia: median monthly wage, formal sector employees",
   "pg.pl.official.dosm.hhincome": "Malaysia: median monthly household income",
-  "pg.pl.official.value.myr_month": "RM {value} a month"
+  "pg.pl.official.value.myr_month": "RM {value} a month",
+  "nav.menu": "Main menu",
+  "nav.group.chinese": "Chinese",
+  "nav.group.others": "Western & others",
+  "nav.group.mine": "My pages",
+  "nav.iching": "I Ching"
 }

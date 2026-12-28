@@ -2503,5 +2503,10 @@
   "pg.pl.official.dosm.unemployment": "馬來西亞：失業率",
   "pg.pl.official.dosm.wage": "馬來西亞：正規部門僱員月薪中位數",
   "pg.pl.official.dosm.hhincome": "馬來西亞：家庭月收入中位數",
-  "pg.pl.official.value.myr_month": "每月 RM {value}"
+  "pg.pl.official.value.myr_month": "每月 RM {value}",
+  "nav.menu": "主選單",
+  "nav.group.chinese": "中華傳統",
+  "nav.group.others": "西方及其他",
+  "nav.group.mine": "我的頁面",
+  "nav.iching": "易經"
 }

@@ -2503,5 +2503,10 @@
   "pg.pl.official.dosm.unemployment": "Malaysia: kadar pengangguran",
   "pg.pl.official.dosm.wage": "Malaysia: gaji bulanan penengah, pekerja sektor formal",
   "pg.pl.official.dosm.hhincome": "Malaysia: pendapatan isi rumah bulanan penengah",
-  "pg.pl.official.value.myr_month": "RM {value} sebulan"
+  "pg.pl.official.value.myr_month": "RM {value} sebulan",
+  "nav.menu": "Menu utama",
+  "nav.group.chinese": "Cina",
+  "nav.group.others": "Barat & lain-lain",
+  "nav.group.mine": "Halaman saya",
+  "nav.iching": "I Ching"
 }
