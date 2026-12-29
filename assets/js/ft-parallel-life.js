@@ -42,14 +42,16 @@
     for (const k in attrs || {}) {
       const v = attrs[k];
       if (v === null || v === undefined || v === false) continue;
-      if (k === "text") n.textContent = v; else if (k === "class") n.className = v; else n.setAttribute(k, v === true ? "" : v);
+      if (k === "text") n.textContent = v; else if (k === "class") n.className = v;
+      else if (k === "style") n.style.cssText = v; // not setAttribute: the browser lock (CSP) blocks style="" attributes
+      else n.setAttribute(k, v === true ? "" : v);
     }
     [].concat(kids || []).forEach((c) => c !== null && c !== undefined && n.append(c));
     return n;
   }
   function sv(tag, attrs, kids) {
     const n = d.createElementNS(SVG, tag);
-    for (const k in attrs || {}) { if (k === "text") n.textContent = attrs[k]; else n.setAttribute(k, attrs[k]); }
+    for (const k in attrs || {}) { if (k === "text") n.textContent = attrs[k]; else if (k === "style") n.style.cssText = attrs[k]; else n.setAttribute(k, attrs[k]); }
     [].concat(kids || []).forEach((c) => c && n.appendChild(c));
     return n;
   }
@@ -567,6 +569,9 @@
 
   // ------------------------------------------------------------ start
   async function start() {
+    // The facts form never sends itself anywhere: the page reads it. (This replaces onsubmit="return false"
+    // in the page, which the browser lock (CSP) would block.)
+    $("pl-facts").addEventListener("submit", (e) => e.preventDefault());
     st.fallback = await loadDict("en");
     st.lang = pickLanguage();
     try { st.dict = st.lang === "en" ? st.fallback : await loadDict(st.lang); } catch (e) { st.dict = st.fallback; }

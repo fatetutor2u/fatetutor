@@ -131,7 +131,7 @@
     const ring = s("circle", { r: r + 6, class: "n-ring", opacity: 0 });
     const tx = s("text", { y: 6, "text-anchor": "middle", class: "n-tok-t" });
     if (r > 24) {
-      tx.setAttribute("style", "font-size:" + Math.round(r * 0.95) + "px");
+      tx.style.fontSize = Math.round(r * 0.95) + "px";
       tx.setAttribute("y", String(Math.round(r * 0.33)));
     }
     g.appendChild(c); g.appendChild(ring); g.appendChild(tx);
@@ -232,22 +232,22 @@
       const x = spread(330, i, len, gap);
       if (!l) { ui.bLetters.push(null); ui.bValues.push(null); ui.bFly.push(null); return; }
       const lt = text(s, ui.b, x, ROW1, "n-letter");
-      lt.setAttribute("style", "font-size:" + size.toFixed(1) + "px");
+      lt.style.fontSize = size.toFixed(1) + "px";
       lt.textContent = l.ch;
       ui.bLetters.push(lt);
       const vt = text(s, ui.b, x, ROW1 + size + 14, "n-work");
-      vt.setAttribute("style", "font-size:" + Math.max(9, size * 0.8).toFixed(1) + "px");
+      vt.style.fontSize = Math.max(9, size * 0.8).toFixed(1) + "px";
       vt.textContent = String(l.v);
       ui.bValues.push(vt);
       const f = text(s, ui.b, x, ROW1 + size + 14, "n-work");
-      f.setAttribute("style", "font-size:" + Math.max(9, size * 0.8).toFixed(1) + "px");
+      f.style.fontSize = Math.max(9, size * 0.8).toFixed(1) + "px";
       f.textContent = String(l.v);
       ui.bFly.push({ node: f, x: x });
     });
     n.words.forEach((wd) => {
       const cx = (spread(330, wd.start, len, gap) + spread(330, wd.end, len, gap)) / 2;
       const wt = text(s, ui.b, cx, 214, "n-work");
-      if (n.words.length > 3) wt.setAttribute("style", "font-size:" + Math.max(9, 14 - n.words.length).toFixed(0) + "px");
+      if (n.words.length > 3) wt.style.fontSize = Math.max(9, 14 - n.words.length).toFixed(0) + "px";
       ui.bWords.push({ node: wt, x: cx });
     });
     ui.bWork = text(s, ui.b, 330, ROWS - 18, "n-work big");

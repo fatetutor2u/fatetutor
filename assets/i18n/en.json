@@ -2509,5 +2509,6 @@
   "nav.group.others": "Western & others",
   "nav.group.mine": "My pages",
   "nav.iching": "I Ching",
-  "nav.skip": "Skip to content"
+  "nav.skip": "Skip to content",
+  "pg.account.err.busy": "Too many requests from this connection. Please wait a minute and try again."
 }

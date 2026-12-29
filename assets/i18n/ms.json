@@ -2509,5 +2509,6 @@
   "nav.group.others": "Barat & lain-lain",
   "nav.group.mine": "Halaman saya",
   "nav.iching": "I Ching",
-  "nav.skip": "Terus ke kandungan"
+  "nav.skip": "Terus ke kandungan",
+  "pg.account.err.busy": "Terlalu banyak permintaan daripada sambungan ini. Sila tunggu seminit, kemudian cuba lagi."
 }

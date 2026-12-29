@@ -108,6 +108,7 @@
         if (value === null || value === undefined || value === false) continue;
         if (key === "class") node.className = value;
         else if (key === "text") node.textContent = value;
+        else if (key === "style") node.style.cssText = value; // not setAttribute: the browser lock (CSP) blocks style="" attributes
         else node.setAttribute(key, value === true ? "" : value);
       }
     }

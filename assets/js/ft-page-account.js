@@ -15,6 +15,8 @@
   const GOOGLE_CLIENT = "837680051618-avmsgrsq28b8h50cm7d3c7fibdh4uv90.apps.googleusercontent.com";
   const GOOGLE_LOCALE = { en: "en", "zh-hans": "zh-CN", "zh-hant": "zh-TW", id: "id", ms: "ms" };
   let words = {}, language = "en", policy = "";
+  // True when the last answer was the Gate's visitor limit (too many requests in one minute).
+  let busy = false;
 
   const t = (key, params) => {
     let text = words[key] || key;
@@ -23,12 +25,14 @@
   };
   const show = (id, on) => { $(id).hidden = !on; };
   const say = (key, params) => { $("ac-status").textContent = key ? t(key, params) : ""; };
-  const fail = (key) => { const e = $("ac-error"); e.textContent = key ? t(key) : ""; e.hidden = !key; };
+  // Whatever went wrong, a visitor who was turned away by the visitor limit is told to wait a minute.
+  const fail = (key) => { if (key && busy) key = "pg.account.err.busy"; const e = $("ac-error"); e.textContent = key ? t(key) : ""; e.hidden = !key; };
   const day = (secs) => new Date(secs * 1000).toLocaleDateString(language === "en" ? "en-GB" : language);
 
   async function api(method, path, body) {
     const headers = { "x-ft": "1" };
     if (body !== undefined) headers["content-type"] = "application/json";
+    busy = false;
     let r;
     try {
       r = await fetch(API + path, { method, credentials: "include", headers, body: body === undefined ? undefined : JSON.stringify(body) });
@@ -37,6 +41,7 @@
     }
     let j = {};
     try { j = await r.json(); } catch (e) { j = {}; }
+    busy = r.status === 429 && /^too many requests/.test(j.error || "");
     return { status: r.status, data: j.ok === false ? null : (j.data !== undefined ? j.data : j), error: j.error };
   }
 

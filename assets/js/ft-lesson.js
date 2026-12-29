@@ -69,6 +69,7 @@
       if (v === null || v === undefined || v === false) continue;
       if (key === "class") node.setAttribute("class", v);
       else if (key === "text") node.textContent = v;
+      else if (key === "style") node.style.cssText = v; // not setAttribute: the browser lock (CSP) blocks style="" attributes
       else node.setAttribute(key, v === true ? "" : v);
     }
   }
@@ -495,6 +496,10 @@
 
   async function start(config) {
     cfg = config;
+    // The birth form never sends itself anywhere: the page reads it. (This replaces onsubmit="return false"
+    // in the page, which the browser lock (CSP) would block.)
+    const panel = d.getElementById("birth-panel");
+    if (panel) panel.addEventListener("submit", (e) => e.preventDefault());
     st.read = store.get("ft." + cfg.key + ".read", []);
     st.fallback = await loadDict("en");
     st.lang = pickLanguage();

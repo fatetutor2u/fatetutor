@@ -32,7 +32,7 @@
 
   function sv(tag, attrs, kids) {
     const n = d.createElementNS(SVG, tag);
-    for (const k in attrs || {}) { if (k === "text") n.textContent = attrs[k]; else n.setAttribute(k, attrs[k]); }
+    for (const k in attrs || {}) { if (k === "text") n.textContent = attrs[k]; else if (k === "style") n.style.cssText = attrs[k]; else n.setAttribute(k, attrs[k]); }
     [].concat(kids || []).forEach((c) => c && n.appendChild(c));
     return n;
   }

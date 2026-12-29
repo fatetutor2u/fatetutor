@@ -2509,5 +2509,6 @@
   "nav.group.others": "西方及其他",
   "nav.group.mine": "我的页面",
   "nav.iching": "易经",
-  "nav.skip": "跳到正文"
+  "nav.skip": "跳到正文",
+  "pg.account.err.busy": "这个网络连接发出的请求太多。请等一分钟再试。"
 }
