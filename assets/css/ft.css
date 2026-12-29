@@ -69,6 +69,16 @@ button, input, select { font: inherit; color: inherit; }
 .band.lowest { background: var(--surface-lowest); }
 .head { display: grid; gap: 12px; max-width: 62ch; margin-bottom: 36px; }
 
+/* First thing the Tab key reaches; out of sight until then. Written by engine/ft_menu.py.
+   It opens below the band (on a phone: at the foot of the screen), so it never covers the logo. */
+.skip {
+  position: fixed; top: 77px; left: -999px; z-index: 40; padding: 12px 18px; background: var(--gold); color: var(--on-gold);
+  font-weight: 600; text-decoration: none;
+}
+.skip:focus { left: 16px; outline: 2px solid var(--on-gold); outline-offset: -6px; }
+main { scroll-margin-top: 69px; }  /* the band's height, so it never covers the first lines */
+main:focus { outline: none; }
+
 /* ---------- top bar ---------- */
 /* The logo and its band stay exactly as the original site: gold lettering on dark indigo. */
 .topbar {
@@ -115,6 +125,8 @@ button, input, select { font: inherit; color: inherit; }
 @media (max-width: 860px) {
   /* On a phone the band scrolls away with the page, so the menu never covers the reading. */
   .topbar { position: relative; }
+  main { scroll-margin-top: 0; }
+  .skip { top: auto; bottom: 16px; }
   .topbar .wrap { flex-wrap: wrap; gap: 0; padding-top: 6px; padding-bottom: 6px; }
   .topnav { width: 100%; justify-content: flex-start; gap: 0; margin: 0 -7px; }
   .topnav a, .menu > summary { padding: 11px 7px; font-size: 0.8rem; letter-spacing: 0; }
